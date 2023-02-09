@@ -1,21 +1,22 @@
 # Sprint Notes
 
 ## VRRC Dashboard
-- Mockup baseline plot - Drew
-- Coherence matrix plot (time vs time-delta) - Nick/Drew
-- Reduce scope of SG - Drew
-- Pep8 Compliance Github Action - Drew 
+- [x] Mockup baseline plot - Drew
+- [ ] Coherence matrix plot (time vs time-delta) - Nick/Drew
+- [x] Reduce scope of SG - Drew
+- [x] Pep8 Compliance Github Action - Drew 
+       - consider switching from pylint to flake8
 
 
 ## VRRC API
-- Pep8 Compliance Github Action - Tim 
-- Implement add/delete/modify objects to studies & targets table - Tim
-- Test Deploy on AWS - Tim 
+- [ ] Pep8 Compliance Github Action - Tim 
+- [x] Implement add/delete/modify objects to studies & targets table - Tim
+- [x] Test Deploy on AWS - Tim 
 
 
 ## DUAP-InSAR-Processor
-- Preserve DUAP and Docker logs to S3 and or Cloudwatch - Drew
-- Copy Baseline files to s3://vrrc-insar-store/ - Drew
+- [ ] Preserve DUAP and Docker logs to S3 and or Cloudwatch - Drew
+- [ ] Copy Baseline files to s3://vrrc-insar-store/ - Drew
 
 
 ## Docker-Geoserver
