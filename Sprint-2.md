@@ -38,8 +38,8 @@ Investigate AWS Dedicated AWS Environment - Tim
 
 
 ## Demos
-Nick - Timedelta viz
-Drew - Baseline processing workflow
-Tim  - Dockerized VRRC and Ansible deployment
+- Nick - Timedelta viz
+- Drew - Baseline processing workflow
+- Tim  - Dockerized VRRC and Ansible deployment
 
 # Scrum Notes
