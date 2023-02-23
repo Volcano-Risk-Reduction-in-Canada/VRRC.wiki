@@ -24,7 +24,7 @@
 
 
 ## SAR Data Sources
-[ ] Task TSX StripMap over Nazko
+- [ ] Task TSX StripMap over Nazko
 Define strategy for implementing S1 and TSX support - Drew/Nick
     - Gather prelim info
     - Doc in parent wiki
