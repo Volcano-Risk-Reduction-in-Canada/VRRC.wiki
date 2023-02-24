@@ -1,19 +1,21 @@
 # Sprint Notes
 
 ## VRRC Dashboard
-- [ ] Coherence matrix plot (time vs time-delta) - Nick/Drew
-
+- [ ] Coherence matrix plot (time vs time-delta) (Sprint 3) - Nick/Drew
+- [ ] Clean up Dummy Data - Nick
+- [ ] Tab between coherence/baseline plots
 
 ## VRRC API
-- [ ] Dockerize VRRC API
-- [ ] Implement SLC Table
-- [ ] Develop concept for storing static masks
+- [x] Dockerize VRRC API
+- [ ] Deploy on AWS
+- [ ] Implement SLC Table - sprint 3 
+- [ ] Develop concept for storing static masks - sprint 3
 
 
 ## DUAP-InSAR-Processor
-- [ ] Create Baseline processing and storage workflow - Drew
-- [ ] Create Layover and Shadow mask - Drew
-- [ ] Preserve DUAP and Docker logs to S3 and or Cloudwatch - Drew
+- [x] Create Baseline processing and storage workflow - Drew
+- [x] Create Layover and Shadow mask - Drew
+- [x] Preserve DUAP and Docker logs to S3 and or Cloudwatch - Drew
 
 
 ## Docker-Geoserver
@@ -32,13 +34,13 @@ Define strategy for implementing S1 and TSX support - Drew/Nick
 ## System Architecture
 - [ ] AWS Pro services - Review Proposal/Plan for budget - Drew/Nick
 Investigate AWS Dedicated AWS Environment - Tim
-- [ ] ANSIBLE VRRC API deployment - Tim
+- [ ] ANSIBLE VRRC API deployment 50% - Tim
 
 ## Documenting & Reporting
 
 
 ## Demos
-- Nick - Timedelta viz
+- Nick - Timedelta viz (sprint-3)
 - Drew - Baseline processing workflow
 - Tim  - Dockerized VRRC and Ansible deployment
 
