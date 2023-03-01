@@ -1,10 +1,10 @@
 # Sprint Notes
 
 ## VRRC Dashboard
-- [ ] Coherence matrix plot (time vs time-delta) - Nick/Drew
+- [x] Coherence matrix plot (time vs time-delta) - Nick/Drew
 - [ ] Clean up Dummy Data/ update target table usage - Nick
 - [ ] Tab between coherence/baseline plots - Drew
-- [ ] Depricate global variable usage - Nick
+- [x] Deprecate global variable usage - Nick
 
 ## VRRC API
 - [ ] Deploy on AWS - Tim
