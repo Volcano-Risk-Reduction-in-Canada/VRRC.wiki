@@ -19,7 +19,7 @@
 - [ ] Develop concept for storing static masks - Tim
     - Describe required masks - Nick/Drew/Mandip
     - https://github.com/Volcano-Risk-Reduction-in-Canada/duap_insar_processor/wiki/InSAR-Masks
-- [ ] Add DEM table - Tim
+- [ ] Add DEM entry to targets table - Tim
 
 ## DUAP-InSAR-Processor
 - [x] Define Coherence Calculation Refinement - Nick/Drew/Mandip
