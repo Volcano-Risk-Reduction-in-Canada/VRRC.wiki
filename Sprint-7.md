@@ -7,54 +7,57 @@
      * valid IFG selection
      * Time-series display
      * anything other prospective features
-- [ ] Populate Targets dropdown from API (Sprint) - Drew
+- [ ] Populate Targets dropdown from API (Sprint 8) - Drew
 
 ## VRRC API
-- [ ] Implement SLC Table (sprint 7) - Tim
+- [ ] Implement SLC Table - Tim
     - Investigate EODMS SLC metadata
-- [ ] Develop concept for storing static masks (sprint 7) - Tim
+- [ ] Implement Beam Table
+- [ ] Implement EODMS product upload workflow
+    - [ ] create database record
+    - [ ] Download and move image product to S3
+- [ ] Develop concept for storing static masks - Tim
     - Describe required masks - Nick/Drew/Mandip
     - https://github.com/Volcano-Risk-Reduction-in-Canada/duap_insar_processor/wiki/InSAR-Masks
-
+- [ ] Add DEM table - Tim
 
 ## DUAP-InSAR-Processor
 - [x] Define Coherence Calculation Refinement - Nick/Drew/Mandip
+     - [ ] Define mask sources - Mandip
 - [ ] single command average coherence matrix production (backlog) - 
     - args: target, method 
-
-- [ ] Create Layover and Shadow mask for each site/beam combo (sprint 7) - Drew/Mandip
-
-- [ ] Gacos atm correction (sprint 7)
+- [ ] Create Layover and Shadow mask for each site/beam combo - Drew/Mandip
+- [ ] Create all .par file processing workflow - Drew/Nick
+- [ ] Gacos atm correction
       - develop workflow to apply a single atmospheric correction - Nick
 
 ## Docker-Geoserver
-- Geoserver bug crashing unexpectedly (sprint 7)
+- Geoserver bug crashing unexpectedly
     - Investigate why it's crashing - Tim/Drew/Nick
-- Migrate S3 IFG storage to EFS (sprint 7) - Tim/Drew
+- Migrate S3 IFG storage to EFS - Tim/Drew
 
 
 ## EODMS-CLI
-- [x] add Edgecumbe 3M36D - Drew/Mandip
+
 
 ## SAR Data Sources
-- [x] RCM Standard coverage submissions - 2D
 - [ ] Task TSX StripMap over Nazko - Drew
-- [x] Define workflow for implementing S1 - Drew/Nick
+- [ ] Investigate HyP3 for S1 IFG retrieval from subscriptions (Sprint 8) - Nick/Drew
 
 
 ## System Architecture
 - [ ] Dedicated AWS (Dev/Staging) Environment - Tim/Drew
       - Cloud intake form - Drew
 - [ ] ANSIBLE add geoserver deployment - Tim
+     - [ ] Investigate Cloud Formation and Kubernetes - Tim
 
 
 ## Documenting & Reporting
-- [x] Presentation to NRCan Chief Scientist April 18, 2023
 
 ## Demos
-- Drew - RCM Order Handling System
-- Tim  - VRRC-API SLC Table
-- Mandip - ???
-- Nick   - Gacos ATM Correction?
+- Drew - Something from Gamma - TDB
+- Tim  - Upload SLC and populate metadata
+- Mandip - Something from Gamma - TBD
+- Nick   - Gacos ATM Correction
 
 # Scrum Notes
