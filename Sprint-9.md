@@ -1,12 +1,12 @@
 # Sprint Notes
 
 ## VRRC Dashboard
-- [ ] Populate Targets dropdown from API - Drew
-- [ ] Add AOI overlay in geoserver - Mandip/Drew
+- [ ] Populate Targets dropdown from API - Drew - Sprint 10
+- [ ] Add AOI overlay in geoserver - Mandip/Drew - Sprint 10
 
 ## VRRC API
-- [ ] Fixes to targets table - Tim
-- [ ] Implement SLC Table - Tim
+- [ ] Fixes to targets table - Tim - Sprint 10
+- [ ] Implement SLC Table - Tim - Sprint 10
 
 - [ ] Implement Beam Table - backlogged
 - [ ] Implement EODMS product upload workflow - backlogged
@@ -24,9 +24,10 @@
      - [ ] Define mask sources - Mandip - PR pending review
 - [ ] single command average coherence matrix production (backlog) - 
     - args: target, method 
-- [ ] Create all .par file processing workflow - Drew/Nick
-- [ ] Gacos atm correction - Sprint 9
+- [x] Create all .par file processing workflow - Drew/Nick
+- [ ] Gacos atm correction - Nick
       - develop workflow to apply a single atmospheric correction - Nick/Mandip
+      - Mandip will takeover
 - [ ] Reprocess 2-3 beam stacks to get files for atm correction analysis: Nick - backlog
       - incidence angle in map coords
       - IFG in RDC
@@ -35,16 +36,16 @@
 ## Docker-Geoserver
 - Geoserver bug crashing unexpectedly
     - Investigate why it's crashing - Tim/Drew/Nick
-- Migrate S3 IFG storage to EFS - Tim/Drew - Sprint 9 
+- Migrate S3 IFG storage to EFS - Tim/Drew - Sprint 10
 
 
 ## EODMS-CLI
 * Note CSA processing backlog causing missed images
 
 ## SAR Data Sources
-- [ ] Task TSX StripMap over Nazko/Edgecumbe - Drew
+- [ ] Task TSX StripMap over Edgecumbe - Drew
 - [x] Request to Edgecumbe RCM standard volcano coverages in July SCWG meeting - Drew
-- [ ] Investigate HyP3 for S1 IFG retrieval from subscriptions (Sprint 9) - Drew/Mandip
+- [x] Investigate HyP3 for S1 IFG retrieval from subscriptions (Sprint 9) - Drew/Mandip
       - (example structure) https://gitlab.seismo.nrcan.gc.ca/seismology/sentinel-tools
       - No way to automatically download subscription Interferograms, need to write code to request processing
       - write processing request and download script 
