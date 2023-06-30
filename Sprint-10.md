@@ -1,17 +1,17 @@
 # Sprint Notes
 
 ## VRRC Dashboard
-- [ ] Populate Targets dropdown from API - Drew
-- [ ] Add AOI overlay in geoserver - Mandip/Drew
-- [ ] Internal UI design session with Melanie/Yannick - Drew
+- [ ] Populate Targets dropdown from API - Drew Sprint 11
+- [ ] Add AOI overlay in geoserver - Mandip/Drew Sprint 11
+- [ ] Internal UI design session with Melanie/Yannick - Drew 
 
 ## VRRC API
-- [ ] Fixes to targets table - Tim
-- [ ] Implement SLC Table - Tim
-    - [ ] Implement Beam Table - Tim
+- [x] Fixes to targets table - Tim
+- [ ] Implement SLC Table - Tim - Sprint 11
+    - [ ] Implement Beam Table - Tim - Sprint 11
 
 - [ ] Implement EODMS product upload workflow - backlogged
-    - [ ] Re: Will M. 
+    - [x] Re: Will M. 
     - [ ] create database record
     - [ ] Download and move image product to S3
 
@@ -25,12 +25,12 @@
 
 ## DUAP-InSAR-Processor
 - [x] Define Coherence Calculation Refinement - Nick/Drew/Mandip
-     - [ ] Define mask sources - Mandip - PR pending review
+     - [x] Define mask sources - Mandip
 
 - [ ] single command average coherence matrix production (backlog) - 
     - args: target, method
 
-- [ ] Gacos atm correction - Mandip
+- [ ] Gacos atm correction - Mandip - Sprint 11
       - develop workflow to apply a single atmospheric correction - Mandip
       - [ ] Reprocess 2-3 beam stacks to get files for atm correction analysis: Nick - backlog
           - incidence angle in map coords
@@ -41,33 +41,36 @@
 - Geoserver bug crashing unexpectedly
     - Investigate why it's crashing - Tim/Drew/Nick
 - Migrate S3 IFG storage to EFS - Tim/Drew
+- Investigate the use of pre-cached raster tiles
 
 
 ## EODMS-CLI
 * Note CSA processing backlog causing missed images
-- [ ] Write script to populate VRRC-API when new imagery is downloaded - Drew/Tim
+- [ ] Write script to populate VRRC-API when new imagery is downloaded - Drew/Tim (50%) 
 
 ## SAR Data Sources
+- [ ] RCM MOU - Brianna?
 - [ ] Task TSX StripMap over Edgecumbe - Drew
-- [ ] Investigate HyP3 for S1 IFG retrieval from subscriptions - Drew/Mandip
-      - { ] Fix issues with certificate error
-      - [ ] Fix error with repeat login - switch to token auth
-      - [ ] Commit HyP3 script to Github repo
+- [x] Investigate HyP3 for S1 IFG retrieval from subscriptions - Drew/Mandip
+      - [x] Fix issues with certificate error
+      - [x] Fix error with repeat login - switch to token auth
+      - [x] Commit HyP3 script to Github repo
 
 
 ## System Architecture
 - [ ] Dedicated AWS (Dev/Staging) Environment - Tim/Drew
       - Cloud intake form - Drew
-- [ ] Cloud Formation add geoserver deployment - Tim - backlogged
-- [ ] Investigate Cloud Formation and Kubernetes - Tim - backlogged
+- [ ] Cloud Formation (aws cdk) add geoserver deployment - Tim - backlogged
+- [ ] Investigate Cloud Formation (aws cdk) and Kubernetes - Tim - backlogged
 
 
 ## Documenting & Reporting
- - [ ] Estimate travel budget for Nancy - Drew 
+ - [x] Estimate travel budget for Nancy - Drew
 
 ## Demos
+- Mandip - Gacos - HyP3
+- Tim - AWS CDK
 - Drew/Tim -  eodms-cli POST requests to VRRC-API for new SLCs
-- Mandip - Gacos
 - Nick - ???
 
 # Scrum Notes
