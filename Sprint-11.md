@@ -1,14 +1,14 @@
 # Sprint Notes
 
 ## VRRC Dashboard
-- [ ] Populate Targets dropdown from API - Drew (Blocked by Beam Table)
-- [ ] Add AOI overlay in Dashboard from VRRC-API - Mandip/Drew
-- [ ] Internal UI design session with Melanie/Yannick - Drew 
+- [ ] Populate Targets dropdown from API - Drew (Blocked by Beam Table) - Sprint 12
+- [x] Add AOI overlay in Dashboard from VRRC-API - Mandip/Drew
+- [x] Internal UI design session with Melanie/Yannick - Drew 
 
 ## VRRC API
-- [ ] Rework unit testing for SLC and Study table - Tim
-- [ ] Implement SLC Table - Tim
-    - [ ] Implement Beam Table - Tim
+- [x] Rework unit testing for SLC and Study table - Tim
+- [ ] Implement SLC Table - Tim - Sprint 12
+    - [ ] Implement Beam Table - Tim - Sprint 12
 
 - [ ] Implement EODMS product upload workflow - backlogged
     - [ ] create database record
@@ -19,9 +19,9 @@
         - https://github.com/Volcano-Risk-Reduction-in-Canada/duap_insar_processor/wiki/InSAR-Masks
     - [ ] Store glacial and waterbody footprint maps
 
-- [ ] Add DEM entry to targets table - Tim 
-    - Add entry to DB diagram- Tim
-    - Storing of DEM data - Tim - backlogged
+- [x] Add DEM entry to targets table - Tim 
+    - [x] Add entry to DB diagram- Tim
+    - [ ] Storing of DEM data - Tim - backlogged
 
 ## DUAP-InSAR-Processor
 - [ ] single command average coherence matrix production (backlog) - 
@@ -42,9 +42,8 @@
 
 
 ## EODMS-CLI
-* Note CSA processing backlog causing missed images
 - [ ] Write script to populate VRRC-API SLC table when new imagery is downloaded - Drew/Tim (50%) 
-- [ ] Implement HyP3 processing/download for test site - Edgecumbe - Mandip
+- [ ] Implement HyP3 processing/download for test site - Edgecumbe - Mandip - Sprint 12
      - Try running on eodms-cli ec2 instance
 
 ## SAR Data Sources
@@ -60,12 +59,10 @@
 
 
 ## Documenting & Reporting
- - [ ] ASAR - Mandip - Drew
+ - [ ] ASAR Presentation - Mandip - Drew
  - [ ] Re:Invent - Tim
  - [ ] Fringe - Drew
 
-## Fringe Paper
-- [ ] First working draft 
 
 ## Demos
 - Mandip - GACOS Testing
