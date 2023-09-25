@@ -4,7 +4,7 @@
 - [ ] Populate Targets dropdown from API - Drew
 - [ ] Add AOI overlay homepage in Dashboard from VRRC-API - Drew
 - [ ] Internal UI design session convert meeting notes to github issues - Drew 
-      - [ ] Consider additional Dash development resource (Student/TBIPS/Casual) - Drew
+    - [ ] Consider additional Dash development resource (Student/TBIPS/Casual) - Drew
 
 ## VRRC API
 - [ ] Implement SLC Table - Tim
