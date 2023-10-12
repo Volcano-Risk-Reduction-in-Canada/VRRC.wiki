@@ -1,10 +1,10 @@
 # Sprint Notes
 
 ## VRRC Dashboard
-- [ ] Populate Targets dropdown from API - Drew
+- [ ] Populate Targets dropdown from API - 95% done - Drew
 - [ ] Add AOI overlay homepage in Dashboard from VRRC-API - Drew
-- [ ] Internal UI design session convert meeting notes to github issues - Drew 
-    - [ ] Consider additional Dash development resource (Student/TBIPS/Casual) - Drew
+- [x] Internal UI design session convert meeting notes to github issues - Drew 
+    - [x] Consider additional Dash development resource (Student/TBIPS/Casual) - Drew
 
 ## VRRC API
 
@@ -33,16 +33,17 @@
        - Open conversation with Gacos Dev team
 
 - [ ] RAiDER Atmospheric Correction - Mandip
-    - [ ] Investigate use - Mandip
+    - [x] Investigate use - Mandip
     - [ ] Generate test correction - Mandip
     - [ ] Document Weather model requirements - Mandip
         - [ ] ECMWF Costs
         - [ ] Access to Environment Canada weather model - Nick
 
 - [ ] Raster Tiles - Mandip
-    - [ ] auto create RGB Geotiff
-    - [ ] create raster tiles (gdal2tiles.py)
+    - [x] auto create RGB Geotiff
+    - [x] create raster tiles (gdal2tiles.py)
     - [ ] Test on Dash leaflet
+    - [ ] Test on S3 directly
 
 ## Docker-Geoserver
 - Geoserver bug crashing unexpectedly
@@ -51,16 +52,15 @@
     - Investigate the use of pre-cached raster tiles
 
 
-## InSAR Data Manager
+## VRRC-InSAR-Hub 
 
-- [ ] Implement EODMS product upload workflow
+- [ ] Implement EODMS product upload workflow 50%
     - [ ] create database record
     - [ ] Download and move image product to S3
     - [ ] Create SQS job in AWS to start processing
 
 ## SAR Data Sources
 - [ ] RCM MOU - Brianna - Drew
-- [ ] Task TSX StripMap over Edgecumbe - backlog -  Drew
 
 
 ## System Architecture
