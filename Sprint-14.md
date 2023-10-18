@@ -84,4 +84,13 @@
 - Drew - Campi Flegrei results
 
 # Scrum Notes:
+Tim - Going through AWS re:invent session registration
+    - EODMS Search Working in InSAR hub
 
+Mandip - Rastertiles, fixing zoom issue
+       - Continue setting up EC2 instance
+       - RAiDER if time permits
+
+Drew - Campi Flegrei 5M18, process full stack
+     - Looking how we can plug into G-VEWERS
+     - 
