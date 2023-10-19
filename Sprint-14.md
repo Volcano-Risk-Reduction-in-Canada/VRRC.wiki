@@ -94,3 +94,15 @@ Mandip - Rastertiles, fixing zoom issue
 Drew - Campi Flegrei 5M18, process full stack
      - Looking how we can plug into G-VEWERS
      - 
+
+2023-10-19
+Tim - EODMS Search 
+    - Testing EODMS ordering
+    - Getting travel sorted
+
+Drew - Dashboard error handling when no response from API
+     - DeepLearning model failed on Campi Flegrei - investigating why
+     - ASAR Abstract accepted
+
+Mandip - Fixing up raster tiles
+       - Dash leaflet
