@@ -51,14 +51,14 @@
 
 ## VRRC-InSAR-Hub 
 - [ ] Implement EODMS product upload workflow 50%
-    - [ ] Finish implementing EODMS search
+    - [x] Finish implementing EODMS search
+    - [ ] Implement EODMS Ordering/Download
     - [ ] create database record
     - [ ] Download and move image product to S3
     - [ ] Create SQS job in AWS to start processing
 
 ## SAR Data Sources
 - [ ] RCM MOU - Brianna - Drew
-
 
 ## System Architecture
 - [ ] Dedicated AWS (Dev/Staging) Environment - Tim/Drew
@@ -70,6 +70,9 @@
 
 ## Administrative
 - [ ] Defining Global Volcano watch shapefile for CSA
+    - [x] High Frequency   - 
+    - [ ] Medium Frequency - 
+    - [ ] Low Frequency    - 
     - [ ] MOU 
 - [ ] Draft MOU with U-Bristol Research Team/COMET
 
