@@ -96,3 +96,15 @@
 - Drew -   Bid draft update
 
 # Scrum Notes:
+October 31, 
+Tim - VRRC API changes
+    - working on hub
+
+Mandip - New HyP3 scene over Campi_Flegrei
+       - blockers: osgeo, dependencies
+       - pumpkin carving
+       - lit review - scientific concept
+
+Drew - Emailed CSA, Re: data sharing
+     - Compiling Scientific concept for ESA proposal
+     - Following up on Lit review
