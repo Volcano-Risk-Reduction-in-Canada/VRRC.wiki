@@ -108,3 +108,11 @@ Mandip - New HyP3 scene over Campi_Flegrei
 Drew - Emailed CSA, Re: data sharing
      - Compiling Scientific concept for ESA proposal
      - Following up on Lit review
+
+November 2, 2023:
+Tim - merged changes to VRRC API
+    - working on InSAR Hub now
+         - downloading imagery and updating metadata
+
+Drew - Working ESA proposal
+     - Getting Edgecumbe, Campi Flegrei and Vesuvius
