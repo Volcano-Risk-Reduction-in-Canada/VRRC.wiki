@@ -116,3 +116,19 @@ Tim - merged changes to VRRC API
 
 Drew - Working ESA proposal
      - Getting Edgecumbe, Campi Flegrei and Vesuvius
+
+Nov 7 - 
+Tim - VRRC-API working on SLC table, adding specialhandling flag
+
+Nick - Busy working on other stuff, plugging in later this week
+
+Mandip - in-person attendance to ASAR
+       - ESA lit review
+           - Reviewing tip & queue methodologies
+           - Deep Learning approach
+
+Drew - Reaching out the Mila director
+     - VRRC dev environment
+     - Working on ASAR presentation
+     - Working on ESA proposal
+     - USGS Edgecumbe RCM data
