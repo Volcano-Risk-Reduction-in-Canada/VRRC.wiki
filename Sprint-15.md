@@ -1,20 +1,21 @@
 # Sprint Notes
 
 ## ESA Proposal
-- [ ] Literature Review
-- [ ] Review potential AI Collaborators (Minerva, IVADO, MDA, others?) - Drew/Mandip/Melanie/Nick
+- [x] Literature Review
+- [x] Review potential AI Collaborators (Minerva, MILA, MDA, others?) - Drew/Mandip/Melanie/Nick
 - [ ] Draft rough proposal - Drew/Mandip
 - [ ] Draft rough budget - Drew/Mandip
 - [ ] Draft rough schedule - Drew/Mandip
 - [ ] Draft rough IT plan - Drew/Mandip/Tim
-- [ ] Draft rough scientific concept (Automated Fringe detection, automated/optimized source modelling, maybe some kind of Sentinel-1 tip and queue) - Drew/Mandip/Nick
+- [x] Draft rough scientific concept (Automated Fringe detection, automated/optimized source modelling, maybe some kind of Sentinel-1 tip and queue) - Drew/Mandip/Nick
 
 
 ## VRRC Dashboard
 - [ ] Add AOI overlay homepage in Dashboard from VRRC-API - Drew
 
 ## VRRC API
-- [ ] Rework link between SLC and target table - Tim
+- [x] Rework link between SLC and target table - Tim
+- [x] Adding special handling flag to SLC table - Tim
 - [ ] Develop concept for storing static masks - Tim - backlogged
     - Describe required masks - Nick/Drew/Mandip
         - https://github.com/Volcano-Risk-Reduction-in-Canada/duap_insar_processor/wiki/InSAR-Masks
@@ -28,7 +29,7 @@
 
 
 ## DUAP-InSAR-Processor
-- [ ] single command average coherence matrix production  - Mandip
+- [ ] single command average coherence matrix production- backlog - Mandip
     - args: target, method
 
 - [ ] Gacos atm correction - Mandip - On Pause
@@ -49,6 +50,7 @@
 - [ ] Raster Tiles - Mandip
     - [x] auto create RGB Geotiff
     - [x] create raster tiles (gdal2tiles.py)
+    - [ ] Generate at all zoom levels
     - [ ] Test on Dash leaflet
     - [ ] Test on S3 directly
 
