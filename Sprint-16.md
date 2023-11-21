@@ -93,3 +93,21 @@
 - Tim    - InSAR hub - updating SLC table with EODMS records
 - Drew   - ESA Proposal - some aspect
 - Nick   - ESA Proposal - some aspect
+
+
+Scrum Notes:
+Tim - Working InSAR hub 
+    - using InSAR hub to interact with API
+    - prepping for AWS trip
+
+Mandip - Working on ESA proposal
+       - added blurb about synthetic data
+       - Schedule Gantt chart and WBS
+       - prepping for ASAR
+
+Drew - Working on ESA proposal
+     - Meeting CSA 
+     - Mila
+     - Prepping presentation
+
+Nick - Minor updates
