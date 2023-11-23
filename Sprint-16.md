@@ -2,9 +2,7 @@
 
 ## ESA Proposal
 - [ ] Literature Review
-
       - [x] Preliminary Review 
-
       - [ ] Detailed review (grouped by theme and/or research group) 
 - [ ] Draft rough proposal - Drew/Mandip/Nick
 - [ ] Draft rough budget - Drew/Mandip/Nick
@@ -23,8 +21,6 @@
     - [ ] Store glacial and waterbody footprint maps
 - [ ] Add DEM entry to targets table - Tim  - backlogged
     - [ ] Storing of DEM data - Tim
-- [ ] Implement HyP3 processing/download for test site - Edgecumbe - Mandip - backlog
-     - Try running on eodms-cli ec2 instance
 
 
 ## DUAP-InSAR-Processor
@@ -44,7 +40,7 @@
     - [ ] Generate test correction - Mandip
     - [ ] Document Weather model requirements - Mandip
         - [ ] ECMWF Costs
-        - [ ] Access to Environment Canada weather model - Nick
+        - [x] Access to Environment Canada weather model - Nick
 
 - [ ] Raster Tiles - Mandip
     - [x] auto create RGB Geotiff
@@ -61,14 +57,16 @@
 
 
 ## VRRC-InSAR-Hub 
-- [ ] Implement EODMS product upload workflow 50%
-    - [ ] create database record
+- [ ] Implement EODMS product upload workflow
+    - [ ] create database record 50%
     - [ ] Implement EODMS Ordering/Download
     - [ ] Download and move image product to S3
     - [ ] Create SQS job in AWS to start processing/
+- [ ] Implement HyP3 processing/download for test site - Edgecumbe - Mandip - backlog
+     - Try running on eodms-cli ec2 instance
 
 ## SAR Data Sources
-- [ ] RCM MOU - Brianna - Drew
+- [x] RCM MOU - Brianna - Drew
 
 ## System Architecture
 - [ ] Dedicated AWS (Dev/Staging) Environment - Tim/Drew
