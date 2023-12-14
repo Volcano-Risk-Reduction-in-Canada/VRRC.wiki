@@ -87,3 +87,16 @@
 
 Scrum Notes:
 
+Mandip - expenses submitted
+       - working on rastertiles and 
+
+Nicholas - Had to write in Perl
+
+Tim - Working on CDK in VRRC-dev 
+    - Testing with Cloud9 
+
+Drew - RCM Standard Coverage Working Group Meeting
+     - Working on Dashboard overview page, almost done
+     - Meeting with NRCan IP - Eula for products almost done
+     - Submitted ad-hoc for brava (Maybe try spotlight out) 
+     - Re-processed Marapi Emergency data
