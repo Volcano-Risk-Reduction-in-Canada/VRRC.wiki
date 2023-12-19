@@ -100,3 +100,16 @@ Drew - RCM Standard Coverage Working Group Meeting
      - Meeting with NRCan IP - Eula for products almost done
      - Submitted ad-hoc for brava (Maybe try spotlight out) 
      - Re-processed Marapi Emergency data
+
+December 19, 2023
+Tim - AWS CDK Deployment for VRRC-API 
+        - DB and API jumpbox
+
+Mandip - Rastertiles no data issue fixed
+       - older gdal version 
+       - working on the projection misalignment
+
+Nick - Packing and moving
+
+Drew - VRRC Dashboard
+     - Iceland volcano continuing to monitor closely
