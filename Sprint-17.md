@@ -113,3 +113,25 @@ Nick - Packing and moving
 
 Drew - VRRC Dashboard
      - Iceland volcano continuing to monitor closely
+
+January 9, 2024
+Drew - Watching Reykjanes deformation
+     - Dashboard homepage 
+     - COMET AI Model working
+     - Working with NRCan Legal on EULA for sharing InSAR data
+
+Tim - back today
+    - working on cdk
+         - postgres deployed
+         - working on configuring postgis deployment
+         - working on 
+
+Mandip - getting latest gdal working on docker, not stable
+       - working on latest stable gdal issue
+       - trying later ubuntu versions
+       - Raider
+
+Nick - Back in ottawa
+     - Working on Seiscom
+     - Reading through material 
+
