@@ -1,8 +1,8 @@
 # Sprint Notes
 
 ## VRRC Dashboard
-- [ ] Add AOI overlay homepage in Dashboard from VRRC-API - 50% - Drew
-- [ ] Coherence and baseline plots not updating after InSAR processing - Drew
+- [x] Add AOI overlay homepage in Dashboard from VRRC-API - Drew
+- [x] Coherence and baseline plots not updating after InSAR processing - Drew
 
 ## VRRC API
 - [ ] Develop concept for storing static masks - Tim - backlogged
