@@ -94,6 +94,12 @@
 Scrum Notes:
 
 January 16
+Drew - Got FSDN Seismic events working on dashboard display
+
+Mandip - Working on upgrading Ubuntu 22.04 in duap_insar_processor
+
+Tim - Upgrading CHIS Gitlab environment
+    - Fix API route ticket
 
 January 18
 
