@@ -1,0 +1,101 @@
+# Sprint Notes
+
+## VRRC Dashboard
+- [ ] Populate landing page tables with most recent SLC date and beam - Drew
+- [ ] Use CHIS FDSN to display recent seismicity - Drew
+
+## VRRC API
+- [ ] API Route for most recent SLC - Tim 
+- [ ] Develop concept for storing static masks - Tim - backlogged
+    - Describe required masks - Nick/Drew/Mandip
+        - https://github.com/Volcano-Risk-Reduction-in-Canada/duap_insar_processor/wiki/InSAR-Masks
+    - [ ] Store glacial and waterbody footprint maps
+- [ ] Add DEM entry to targets table - Tim  - backlogged
+    - [ ] Storing of DEM data - Tim
+
+
+## DUAP-InSAR-Processor
+- [ ] single command average coherence matrix production- backlog - Mandip
+    - args: target, method
+
+- [ ] Gacos atm correction - Mandip - On Pause
+      - develop workflow to apply a single atmospheric correction - Mandip
+      - [ ] Reprocess 2-3 beam stacks to get files for atm correction analysis: Nick - backlog
+          - incidence angle in map coords
+          - IFG in RDC
+          - DEM in RDC
+       - Open conversation with Gacos Dev team
+
+- [ ] RAiDER Atmospheric Correction - Mandip
+    - [x] Investigate use - Mandip
+    - [ ] Generate test correction - Mandip
+    - [ ] Document Weather model requirements - Mandip
+        - [ ] ECMWF Costs
+        - [x] Access to Environment Canada weather model - Nick
+
+- [ ] Raster Tiles - Mandip
+    - [x] auto create RGB Geotiff
+    - [x] create raster tiles (gdal2tiles.py)
+    - [ ] Generate at all zoom levels
+    - [ ] Test on Dash leaflet
+    - [ ] Test on S3 directly
+
+## Docker-Geoserver
+- Geoserver bug crashing unexpectedly
+    - Investigate why it's crashing - Tim/Drew/Nick
+- Migrate S3 IFG storage to EFS - Drew/Tim/
+    - Investigate the use of pre-cached raster tiles
+
+
+## VRRC-InSAR-Hub 
+- [ ] Implement EODMS product upload workflow
+    - [ ] create database record in SLC table - 50%
+    - [ ] Implement EODMS Ordering/Download
+        - [ ] Flag to Ignore SpecialHandlingData
+    - [ ] Download and move image product to S3
+    - [ ] Create SQS job in AWS to start processing/
+- [ ] Implement HyP3 processing/download for test site - Edgecumbe - Mandip - backlog
+     - Try running on eodms-cli ec2 instance
+
+## SAR Data Sources
+- [ ] RCM MOU - Review - Drew
+
+## System Architecture
+- [ ] Dedicated AWS (Staging) Environment - backlog - Tim/Drew
+- [ ] Automate CDK deployment
+    - [ ] PosGreSQL
+    - [ ] PostGIS
+    - [ ] S3 Buckets
+    - [ ] VRRC-Dashboard
+    - [ ] InSAR Hub
+
+- [ ] Develop rough cost estimate for API and DB - Tim
+
+
+## Documenting & Reporting
+- [ ] Flow chart for deformation checking and escalation - Drew
+
+## Administrative
+- [ ] Defining Global Volcano watch shapefile for CSA - Drew/Nick
+    - [x] High Frequency   - 
+    - [ ] Medium Frequency - on hold 
+    - [ ] Low Frequency    - on hold 
+    - [ ] MOU 
+- [ ] Draft MOU with U-Bristol Research Team/COMET
+
+
+## Demos
+- Mandip - Ubuntu 22
+- Tim    - CDK PostGIS
+- Drew   - FSDN
+- Nick   -
+
+
+Scrum Notes:
+
+January 16
+
+January 18
+
+January 23
+
