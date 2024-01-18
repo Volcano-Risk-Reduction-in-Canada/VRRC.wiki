@@ -102,6 +102,17 @@ Tim - Upgrading CHIS Gitlab environment
     - Fix API route ticket
 
 January 18
+Drew - Still workin FDSN visualization
+     - Still blocked on slc date
+     - Review on CSA global volcano watch
+
+Tim - Working on API latest SLC issue 
+
+Mandip - Testing Ubuntu 22.04 
+       - New laptop specs
+       - Need latest version of Gamma and DUAP
+       - Prep for upcoming NISAR session
+
 
 January 23
 
