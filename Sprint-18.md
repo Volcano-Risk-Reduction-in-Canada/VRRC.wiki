@@ -116,3 +116,17 @@ Mandip - Testing Ubuntu 22.04
 
 January 23
 
+Tim - New version of targets table pushed to API
+    - Putting together trip report for Re:Invent
+    - back to CDK after that
+
+Drew - Working on InSAR dashboard
+     - Re-writing CNN automated detection script
+     - NISAR Workshop
+     - SSA Paper, discuss
+
+Mandip - SSA paper
+       - NISAR
+       - Ubuntu 22 
+       - Latest versions of DUAP and Gamma
+       - RasterTiles
