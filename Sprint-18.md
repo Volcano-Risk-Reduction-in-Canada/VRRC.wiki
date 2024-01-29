@@ -1,11 +1,11 @@
 # Sprint Notes
 
 ## VRRC Dashboard
-- [ ] Populate landing page tables with most recent SLC date and beam - Drew
-- [ ] Use CHIS FDSN to display recent seismicity - Drew
+- [ ] Populate landing page tables with most recent SLC date and beam 50% - Drew
+- [x] Use CHIS FDSN to display recent seismicity - Drew
 
 ## VRRC API
-- [ ] API Route for most recent SLC - Tim 
+- [x] API Route for most recent SLC - Tim 
 - [ ] Develop concept for storing static masks - Tim - backlogged
     - Describe required masks - Nick/Drew/Mandip
         - https://github.com/Volcano-Risk-Reduction-in-Canada/duap_insar_processor/wiki/InSAR-Masks
@@ -40,6 +40,10 @@
     - [ ] Test on Dash leaflet
     - [ ] Test on S3 directly
 
+- [ ] Upgrade docker image to Ubuntu 22.04 50% complete (gdal issue) - Mandip
+    - [ ] Upgrade to matching Gamma Version Nov 2022 
+    - [ ] utilize latest duap scripts
+
 ## Docker-Geoserver
 - Geoserver bug crashing unexpectedly
     - Investigate why it's crashing - Tim/Drew/Nick
@@ -63,17 +67,21 @@
 ## System Architecture
 - [ ] Dedicated AWS (Staging) Environment - backlog - Tim/Drew
 - [ ] Automate CDK deployment
-    - [ ] PosGreSQL
-    - [ ] PostGIS
+    - [x] PosGreSQL
+    - [ ] PostGIS - blocked (RDS poorly documented, utilize Docker image)
     - [ ] S3 Buckets
     - [ ] VRRC-Dashboard
     - [ ] InSAR Hub
+    - [ ] IAM Roles, Security Groups etc. 
 
 - [ ] Develop rough cost estimate for API and DB - Tim
+    - [ ] Running $140/month as of Jan 29, 2024 
 
 
 ## Documenting & Reporting
-- [ ] Flow chart for deformation checking and escalation - Drew
+- [ ] Flow chart for deformation checking and escalation 50% - Drew
+- [ ] Milestone Report due end of Fiscal
+- [ ] SSA Call for papers (North American Volcanism)
 
 ## Administrative
 - [ ] Defining Global Volcano watch shapefile for CSA - Drew/Nick
@@ -87,7 +95,7 @@
 ## Demos
 - Mandip - Ubuntu 22
 - Tim    - CDK PostGIS
-- Drew   - FSDN
+- Drew   - FDSN
 - Nick   -
 
 
