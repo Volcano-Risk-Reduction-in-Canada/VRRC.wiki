@@ -108,6 +108,15 @@
 Scrum Notes:
 
 January 30, 2024
+Tim - Working on CDK ECS infrastructure 
+    - Other CHIS work, GitLab upgrade 
+
+Mandip - Working on Ubuntu 22 upgrade libgdal missing file issue
+
+Drew - Final draft of EULA
+     - Working on Global Volcano coverage
+     - Dashboard updates
+     - eodms script put new SLC record API
 
 February 1, 2024
 
