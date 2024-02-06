@@ -125,3 +125,8 @@ Drew - Dashboard homepage update
      - EODMS CLI slc record creation script
      - Article writing and slides for Melanie
 
+Tim - Working on CDK ECS infrastructure 
+    - Dentist Appointment Feb 6 from 1:30-3:30 PM (Ottawa time) 
+
+Mandip - Working on Ubuntu 22 upgrade - issues with shift in upgraded version
+
