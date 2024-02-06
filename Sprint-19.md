@@ -121,5 +121,7 @@ Drew - Final draft of EULA
 February 1, 2024
 
 February 6, 2024
-
+Drew - Dashboard homepage update
+     - EODMS CLI slc record creation script
+     - Article writing and slides for Melanie
 
