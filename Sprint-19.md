@@ -1,8 +1,8 @@
 # Sprint Notes
 
 ## VRRC Dashboard
-- [ ] Populate landing page tables with most recent SLC date and beam 50% - Drew
-- [ ] Style Volcano monitoring sites - Drew 
+- [ ] Populate landing page tables with most recent SLC date and beam 75% - Drew
+- [x] Style Volcano monitoring sites - Drew 
 - [ ] Click on volcano site link to site page 
 - [x] Use CHIS FDSN to display recent seismicity - Drew
 
@@ -41,9 +41,9 @@
     - [ ] Test on Dash leaflet - Drew/Mandip
     - [ ] Test on S3 directly - Drew/Mandip
 
-- [ ] Upgrade docker image to Ubuntu 22.04 50% complete (gdal issue) - Mandip
-    - [ ] Upgrade to matching Gamma Version Nov 2022 
-    - [ ] utilize latest duap scripts
+- [x] Upgrade docker image to Ubuntu 22.04 50% complete (gdal issue) - Mandip
+    - [x] Upgrade to matching Gamma Version Nov 2022 
+    - [x] utilize latest duap scripts
 
 ## Docker-Geoserver
 - Geoserver bug crashing unexpectedly
@@ -52,7 +52,7 @@
     - Investigate the use of pre-cached raster tiles
 
 ## EODMS-CLI 
-- [ ] script to automate adding new images to the SLC table
+- [ ] script to automate adding new images to the SLC table - Drew
 
 ## VRRC-InSAR-Hub 
 - [ ] Implement EODMS product upload workflow
@@ -71,13 +71,14 @@
 - [ ] Dedicated AWS (Staging) Environment - backlog - Tim/Drew
 - [ ] Automate CDK deployment
     - [x] PosGreSQL
-    - [ ] PostGIS - blocked (RDS poorly documented, utilize Docker image)
+    - [x] PostGIS - blocked (RDS poorly documented, utilize Docker image)
     - [ ] VRRC API 
-    - [ ] VRRC InSAR-Hub
-    - [ ] S3 Buckets
-    - [ ] VRRC-Dashboard
-    - [ ] InSAR Hub
-    - [ ] IAM Roles, Security Groups etc. 
+
+    - [ ] VRRC InSAR-Hub - backlog 
+    - [ ] S3 Buckets - backlog 
+    - [ ] VRRC-Dashboard - backlog 
+    - [ ] InSAR Hub - backlog 
+    - [ ] IAM Roles, Security Groups etc. - backlog  
 
 - [ ] Develop rough cost estimate for API and DB - Tim
     - [ ] Running $140/month as of Jan 29, 2024 
@@ -85,7 +86,7 @@
 
 ## Documenting & Reporting
 - [ ] Flow chart for deformation checking and escalation 50% - Drew
-- [ ] Milestone Report due end of Fiscal
+- [ ] Milestone Report due end of Fiscal - Drew/Nick 
 - [ ] SSA Call for papers (North American Volcanism) - likely won't do
 
 
@@ -99,9 +100,9 @@
 - [ ] INSAR Data sharing EULA - Melanie/Drew
 
 ## Demos
-- Mandip - Raider/Ubuntu 22
+- Mandip - Ubuntu 22
 - Tim    - CDK ECS
-- Drew   - RasterTiles from S3 on DASH dashboard
+- Drew   - DASH dashboard landing page
 - Nick   - 
 
 
