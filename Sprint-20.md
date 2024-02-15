@@ -109,8 +109,22 @@
 
 
 Scrum Notes:
+Drew - DASH landing page and navigation
+     - hung up on callback errors
+     - EODMS CLI SLC population script
+     - DUAP update PR review
+
+Tim - Working on Postgis static EFS setup working - done
+    - VRRC API container CDK 
+    - Then back to InSAR hub
+
+Mandip - Fixing PR review comments 
+       - Updating duap changes integration into docker build
+       - getting access to linux dev resources
+       - working on rastertiles 
 
 February 15th, 2024
+
 
 February 20th, 2024
 
