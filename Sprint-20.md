@@ -127,4 +127,18 @@ February 15th, 2024
 
 
 February 20th, 2024
+Mandip - Ubuntu upgrade, PR pending
+       - Need to use latest duap_plot from Sergey
+       - testing rastertiles
+       - working on Raider
 
+Tim - Working on CDK 
+    - limitations to CDK
+    - CDK deployment on pause 
+    - refocusing on InSAR hub
+        - auto fetch metadata from EODMS
+
+Drew - added eodms-cli 
+     - Mandip almost duap_insar_processor PR review
+     - Writing up RiskGround SFU newsletter
+     - wrapping dashboard landing page 
