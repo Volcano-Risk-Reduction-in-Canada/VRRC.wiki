@@ -1,7 +1,7 @@
 # Sprint Notes
 
 ## VRRC Dashboard
-- [ ] Click on volcano site link to site page - Drew
+- [x] Click on volcano site link to site page - Drew
 - [ ] Implement local and S3 raster tiles - Drew
 
 ## VRRC API
@@ -12,6 +12,7 @@
 - [ ] Add DEM entry to targets table - Tim  - backlogged
     - [ ] Storing of DEM data - Tim
 - [ ] Implementing a observation log table - Tim
+- [x] Fix Sites/geojson route to display latest SLC acquisition
 
 ## DUAP-InSAR-Processor
 - [ ] single command average coherence matrix production- backlog - Mandip
@@ -30,16 +31,16 @@
     - [ ] Generate test correction - Mandip
     - [ ] Document Weather model requirements - Mandip
         - [ ] ECMWF Costs
-        - [x] Access to Environment Canada weather model - Nick
+    - blocked by weather model access
 
 - [ ] Raster Tiles - Mandip
     - [x] auto create RGB Geotiff
     - [x] create raster tiles (gdal2tiles.py)
-    - [ ] Generate at all zoom levels (hard code)
+    - [x] Generate at all zoom levels (hard code)
     - [ ] Test on Dash leaflet - Drew/Mandip
     - [ ] Test on S3 directly - Drew/Mandip
 
-- [x] Upgrade docker image to Ubuntu 22.04 50% complete (gdal issue) - Mandip
+- [x] Upgrade docker image to Ubuntu 22.04 (gdal issue) - Mandip
     - [x] Upgrade to matching Gamma Version Nov 2022 
     - [x] utilize latest duap scripts
 
@@ -50,7 +51,7 @@
     - Investigate the use of pre-cached raster tiles
 
 ## EODMS-CLI 
-- [ ] script to automate adding new images to the SLC table - Drew
+- [x] script to automate adding new images to the SLC table - Drew
 
 ## VRRC-InSAR-Hub 
 - [ ] Implement EODMS product upload workflow
@@ -69,9 +70,8 @@
 - [ ] Dedicated AWS (Staging) Environment - backlog - Tim/Drew
 - [ ] Automate CDK deployment
     - [x] PosGreSQL
-    - [x] PostGIS - blocked (RDS poorly documented, utilize Docker image)
-        - [ ] Orphan EFS fix, use static EFS - Time
-    - [ ] VRRC API 
+    - [x] PostGIS - manually implemented on RDS
+    - [x] VRRC API 
 
     - [ ] VRRC InSAR-Hub - backlog 
     - [ ] S3 Buckets - backlog 
@@ -81,6 +81,7 @@
 
 - [ ] Develop rough cost estimate for API and DB - Tim
     - [ ] Running $140/month as of Jan 29, 2024 
+    - [ ] Running $106 USD/month as of Feb 26, 2024 
 
 
 ## Documenting & Reporting
