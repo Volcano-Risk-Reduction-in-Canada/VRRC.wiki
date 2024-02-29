@@ -107,6 +107,15 @@
 
 Scrum Notes
 Thursday February 29th, 2024
+Tim - Finishing VRRC API Changes adding source title field for SLC table
+
+Mandip - Raider, working through network issue to access weather model
+       - blocked by network issues
+
+Drew - Making figures SFU article 
+     - Responding Iceland met office
+     - 
+
 
 Tuesday March 5th 2024
 
