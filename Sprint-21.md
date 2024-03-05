@@ -119,6 +119,9 @@ Drew - Making figures SFU article
 
 Tuesday March 5th 2024
 
+Mandip - Working on setting up about new sites / setup processing for these sites / automation
+       - Automating InSAR sharing releases
+
 Thursday March 7th, 2024 
 
 Tuesday March 12th, 2024
