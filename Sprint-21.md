@@ -122,6 +122,15 @@ Tuesday March 5th 2024
 Mandip - Working on setting up about new sites / setup processing for these sites / automation
        - Automating InSAR sharing releases
 
+Tim    - Progress on vrrc-hub - can now acquire SLC metadata from EODMS and upload to VRRC API
+       - Looking at strategies for running vrrc-hub automatically - currently investigating AWS Batch
+
+
+Drew    - Working on powerpoint slides, finishing up article for SFU
+        - DG of HAOB visiting GSC Vancouver, Drew giving presentation
+        - Imminent Iceland eruption - sending data to Iceland Met Office
+
+
 Thursday March 7th, 2024 
 
 Tuesday March 12th, 2024
