@@ -131,7 +131,12 @@ Drew    - Working on powerpoint slides, finishing up article for SFU
         - Imminent Iceland eruption - sending data to Iceland Met Office
 
 
-Thursday March 7th, 2024 
+Thursday March 7th, 2024
+
+Mandip - Progress on setting up about new sites, issues with replicating results between SQS and duap docker
+       - Automating InSAR sharing releases
+       - Creating new RCM draft order of Reykjanes (continuation of current order + new tasking)
+
 
 Tuesday March 12th, 2024
 
