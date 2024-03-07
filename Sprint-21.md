@@ -137,6 +137,7 @@ Mandip - Progress on setting up about new sites, issues with replicating results
        - Automating InSAR sharing releases
        - Creating new RCM draft order of Reykjanes (continuation of current order + new tasking)
 
+Tim    - Working on dockerizing the vrrc-insar-hub and getting it up and running in AWS batch
 
 Tuesday March 12th, 2024
 
