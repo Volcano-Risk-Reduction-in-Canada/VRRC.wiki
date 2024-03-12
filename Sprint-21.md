@@ -148,7 +148,7 @@ Mandip - Progress on setting up about new sites, issues with replicating results
        - Full day on RAiDER possibly on Wednesday or Thursday
 
 Drew    - Article for SFU is done
-        - Working with Eliane pm EULA, blockers
+        - Working with Eliane regarding EULA, blockers
         - Imminent Iceland eruption - sending data to Iceland Met Office
         - Field work in about 2/3 weeks, will be away for 4 days
         - Communicated with Will Mackinnon regarding AWS Dev env
