@@ -117,7 +117,7 @@ Drew - Making figures SFU article
      - 
 
 
-Tuesday March 5th 2024
+**Tuesday March 5th 2024**
 
 Mandip - Working on setting up about new sites / setup processing for these sites / automation
        - Automating InSAR sharing releases
@@ -131,7 +131,7 @@ Drew    - Working on powerpoint slides, finishing up article for SFU
         - Imminent Iceland eruption - sending data to Iceland Met Office
 
 
-Thursday March 7th, 2024
+**Thursday March 7th, 2024**
 
 Mandip - Progress on setting up about new sites, issues with replicating results between SQS and duap docker
        - Automating InSAR sharing releases
@@ -139,7 +139,7 @@ Mandip - Progress on setting up about new sites, issues with replicating results
 
 Tim    - Working on dockerizing the vrrc-insar-hub and getting it up and running in AWS batch
 
-Tuesday March 12th, 2024
+**Tuesday March 12th, 2024**
 
 Tim    - Working on dockerizing the vrrc-insar-hub and getting it up and running in AWS batch, blockers with changing IP addresses
 
