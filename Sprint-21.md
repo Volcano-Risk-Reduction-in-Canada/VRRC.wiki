@@ -141,3 +141,16 @@ Tim    - Working on dockerizing the vrrc-insar-hub and getting it up and running
 
 Tuesday March 12th, 2024
 
+Tim    - Working on dockerizing the vrrc-insar-hub and getting it up and running in AWS batch, blockers with changing IP addresses
+
+Mandip - Progress on setting up about new sites, issues with replicating results between SQS and duap docker
+       - Automating InSAR sharing releases
+       - Full day on RAiDER possibly on Wednesday or Thursday
+
+Drew    - Article for SFU is done
+        - Working with Eliane pm EULA, blockers
+        - Imminent Iceland eruption - sending data to Iceland Met Office
+        - Field work in about 2/3 weeks, will be away for 4 days
+        - Communicated with Will Mackinnon regarding AWS Dev env
+        - Communicated with Charles Blais regarding project handover to CHIS
+
