@@ -154,3 +154,14 @@ Drew    - Article for SFU is done
         - Communicated with Will Mackinnon regarding AWS Dev env
         - Communicated with Charles Blais regarding project handover to CHIS
 
+Thursday March 14, 2024
+
+Tim - getting InSAR hub running in CDK, solved pointing to API
+    - added load balancer 
+    - Amazon Eventbridge
+
+Mandip - Added 2x international monitoring sites Merapi, Kiluea
+       - Automated release assets in GitHub
+
+Drew - Submitting standard coverage orders
+     - working on InSAR dashboard
