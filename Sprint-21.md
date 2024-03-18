@@ -12,7 +12,7 @@
 - [ ] Add DEM entry to targets table - Tim  - backlogged
     - [ ] Storing of DEM data - Tim
 - [ ] Implementing a observation log table - Tim
-- [ ] Add title field to SLC table
+- [x] Add title field to SLC table - Tim 
 
 ## DUAP-InSAR-Processor
 - [ ] single command average coherence matrix production- backlog - Mandip
@@ -37,9 +37,9 @@
     - [ ] Test on Dash leaflet - Drew/Mandip
     - [ ] Test on S3 directly - Drew/Mandip
 
-- [ ] Automate InSAR sharing releases - Mandip
+- [x] Automate InSAR sharing releases - Mandip
 
-- [ ] Choose 3x currently unrestful volcanoes from RCM Global Volcano Watch and start processing stacks - Mandip
+- [x] Choose 3x currently unrestful volcanoes from RCM Global Volcano Watch and start processing stacks - Mandip
 
 
 ## Docker-Geoserver
@@ -53,7 +53,7 @@
 
 ## VRRC-InSAR-Hub 
 - [ ] Implement EODMS product upload workflow
-    - [ ] create database record in SLC table - 50%
+    - [x] create database record in SLC table
     - [ ] Implement EODMS Ordering/Download
         - [ ] Flag to Ignore SpecialHandlingData
     - [ ] Download and move image product to S3
@@ -80,6 +80,7 @@
 - [ ] Develop rough cost estimate for API and DB - Tim
     - [ ] Running $140 USD/month as of Jan 29, 2024 
     - [ ] Running $106 USD/month as of Feb 26, 2024 
+    - [ ] Running $145 USD/month as of March 18, 2024
 
 
 ## Documenting & Reporting
@@ -93,7 +94,7 @@
     - [ ] Medium Frequency - on hold 
     - [ ] Low Frequency    - on hold 
     - [ ] MOU 
-- [ ] Reach out to W.Mackinnnon and Global Affairs Canada Re: AWS Dev Environment Processing
+- [x] Reach out to W.Mackinnnon and Global Affairs Canada Re: AWS Dev Environment Processing
 - [ ] Reach out to Hugo Drouin re: EODMS VAP API 
 - [ ] Draft MOU with U-Bristol Research Team/COMET
 - [ ] INSAR Data sharing EULA - Melanie/Drew
