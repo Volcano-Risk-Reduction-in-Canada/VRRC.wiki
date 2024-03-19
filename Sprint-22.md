@@ -104,6 +104,18 @@
 Scrum Notes
 
 Tuesday March 19, 2024
+Mandip - Fixing InSAR sharing release script
+       - Fixing 5M18  
+       - Focusing on Raider next 
+
+Tim - Get InSAR hub running in Dev with changes, acquiring EODMS metadata 
+    - Working with Squawk for EEW
+
+Nick - Rolling out Seiscom 
+
+Drew - Interviewing Summer students
+     - Dashboard
+     - Alerting flowchart 
 
 Thursday March 21, 2024
 
