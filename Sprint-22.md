@@ -118,6 +118,20 @@ Drew - Interviewing Summer students
      - Alerting flowchart 
 
 Thursday March 21, 2024
+Tim - Working on EODMS updating running in dev environment
+    - pushed change, ability to handle queries with dates
+    - ability to fetch all studies - important for deployment
+
+Drew - Mandip duap_processor
+     - Approving raster tiles PR
+     - Issues getting raster tiles working in Dash
+     
+Mandip - working on Raider
+       - fixed weather model issue
+       - getting access to EMCWF 
+       - generating test correction
+       - drafting Reykjanes OHS order   
+
 
 Tuesday March 26, 2024
 
