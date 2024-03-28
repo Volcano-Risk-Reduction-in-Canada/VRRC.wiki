@@ -118,6 +118,10 @@ Drew - Interviewing Summer students
      - Alerting flowchart 
 
 Thursday March 21, 2024
+
+
+
+Tuesday March 26, 2024
 Tim - Working on EODMS updating running in dev environment
     - pushed change, ability to handle queries with dates
     - ability to fetch all studies - important for deployment
@@ -133,6 +137,14 @@ Mandip - working on Raider
        - drafting Reykjanes OHS order   
 
 
-Tuesday March 26, 2024
-
 Thursday March 28, 2024
+Tim - Working on InSAR hub, same status as Tuesday
+
+Mandip - Sent OHS order for Iceland, 3 beam modes only 5M4, 5M17, 5M13 (Ascending) 
+       - Working on Raider
+       - Observatory field trip today
+
+Drew - Duap_insar_processor PR approved
+     - VRRC Dashboard changes working. Fixing linting errors
+     - Bug getting rastertiles to work
+     - RE: Hugo running EODMS VAP via API
