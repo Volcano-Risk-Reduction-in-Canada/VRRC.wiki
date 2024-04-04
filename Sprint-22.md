@@ -148,3 +148,19 @@ Drew - Duap_insar_processor PR approved
      - VRRC Dashboard changes working. Fixing linting errors
      - Bug getting rastertiles to work
      - RE: Hugo running EODMS VAP via API
+
+Thursday April 4, 2024
+Tim - Working on InSAR Hub running, fetching metadata on a regular basis
+    - All SLC meta data back to 2020 
+
+Nick - Trying out new workbench, PR review
+     - Not a ton of time to contribute
+
+Drew - Coordindate AWS Services 
+     - 
+     - Potential IT student
+
+Mandip - Finishing up detailed instructions for duap_insar_processor deployment
+       - Finish updates to Geoserver instructions 
+       - Continuing working on Raider
+       - 
