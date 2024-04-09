@@ -164,3 +164,23 @@ Mandip - Finishing up detailed instructions for duap_insar_processor deployment
        - Finish updates to Geoserver instructions 
        - Continuing working on Raider
        - 
+
+Tuesday April 8, 2024
+Tim - Reviewing Dashboard PR
+    - Prepping for AWS Pro Serve Meetings
+    - Prepping for Whiteboarding session
+    - Starting Acquiring EODMS Data
+    - Implement Observation log table
+
+Mandip - Working on Year end Assessment 
+       - Continue on with Raider
+       - EODMS CLI PR (Adding Kilauea, Mexico City, and Merapi, Iceland 5M23) 
+       - Try linear regression model
+
+Drew - Prepping for the whiteboarding 
+     - RCM orders Standard coverage
+     - Prepping AWS pro serve meeting
+     - Push sharing EULA
+     - Meeting SFU student- planning to share 5M3 data
+     - Pushed changes to Dashboard
+ 
