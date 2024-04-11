@@ -184,3 +184,18 @@ Drew - Prepping for the whiteboarding
      - Meeting SFU student- planning to share 5M3 data
      - Pushed changes to Dashboard
  
+
+Tuesday April 11, 2024
+Mandip - finished performance review
+       - Working on Raider
+       - Afternoon full of meetings
+       - working on all SLC pair tomorrow
+
+Tim - Looking into what data InSAR hub is pulling compared to landmass sandbox
+    - 
+
+Drew - Earth Observation Forum 2024 - Probably not going to get approved
+     - Giovanni Fusina Presentation
+     - Prep AWS Meeting
+     - Making Simply Science Figures 
+     - Old AWS pro serve proposal 
