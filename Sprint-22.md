@@ -199,3 +199,21 @@ Drew - Earth Observation Forum 2024 - Probably not going to get approved
      - Prep AWS Meeting
      - Making Simply Science Figures 
      - Old AWS pro serve proposal 
+
+April 16, 2024
+Tim - Starting to work on EODMS ordering and downloading working 
+    - Python side pretty simple
+    - Made some changes to the InSAR-hub, missing some images - overlap bug
+
+Drew - Prepping for the meeting AWS pro-services define scope 
+     - deformation alerting workflow
+     - Presented to DRDC on Friday 
+
+Mandip - generating SLC 
+       - using basecalc
+       - full stack
+       - fixed barren island
+
+Nick - 90% of time on seiscomp 
+     - dusted off VRRC dashboard for review
+     - 
