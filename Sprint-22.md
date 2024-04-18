@@ -217,3 +217,9 @@ Mandip - generating SLC
 Nick - 90% of time on seiscomp 
      - dusted off VRRC dashboard for review
      - 
+
+April 16, 2024
+Tim - Working on changes associated in VRRC API associated with EODMS ordering and downloading
+        - Implementing "PUT" method for SLC route in API so that SLC records can be modified
+        - This is needed, for example, so the insar-hub can modify the "status" of SLCs and input S3 URIs for image storage locations
+        - At the same time, will implement query filters on SLCs to make querying SLCs easier (for example, ability to query SLC records from API filtered by beam mode or target)
