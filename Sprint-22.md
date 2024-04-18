@@ -223,3 +223,9 @@ Tim - Working on changes associated in VRRC API associated with EODMS ordering a
         - Implementing "PUT" method for SLC route in API so that SLC records can be modified
         - This is needed, for example, so the insar-hub can modify the "status" of SLCs and input S3 URIs for image storage locations
         - At the same time, will implement query filters on SLCs to make querying SLCs easier (for example, ability to query SLC records from API filtered by beam mode or target)
+Mandip - Working on potential IFG pairs script
+       - Wrote two more Issues/Tasks, 1st is automating DEM generation for a specific site and 2nd is an issue with orbit state vectors
+       - Will start with automating DEM generation for a specific site - Figuring out how to request OHS to reprocess L1 data so from MLC to SLC, if possible
+       - Generated insar results using HyP3 (latest data Apr 15 scene) of the shallow earthquake insar candidate in Northeast BC, waiting on latest ztd image to apply atm corrections using GACOS due to high atm noise in apr 15 scene
+
+
