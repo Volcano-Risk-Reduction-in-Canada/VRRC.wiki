@@ -229,4 +229,18 @@ Mandip - Working on potential IFG pairs script
        - Will start with automating DEM generation for a specific site - Figuring out how to request OHS to reprocess L1 data so from MLC to SLC, if possible
        - Generated insar results using HyP3 (latest data Apr 15 scene) of the shallow earthquake insar candidate in Northeast BC, waiting on latest ztd image to apply atm corrections using GACOS due to high atm noise in apr 15 scene
 
+April 23, 2024
+Mandip - PR for IFG pair matrix pending
+       - Looking into DEM automation
+       - To look into RasterTiles in Dash
 
+Tim - Changes to API for EODMS Acquisitions
+    - Ability to modify SLC records 
+    - Ability to filter SLC requests
+    - back to InSAR Hub
+
+Drew - Writing up feasibility 
+     - Standing Coverage Working Group Adding Mt Baker 
+     - Playing AWS Batch duap_insar_processor
+     - Waiting AWS pro-serve 
+     
