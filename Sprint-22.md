@@ -245,7 +245,10 @@ Drew - Writing up feasibility
      - Waiting AWS pro-serve 
 
 April 25, 2024
-Tim - 
+
+Tim
+* Figuring out order/download methods of py-eodms-rapi. Successfully ordered and downloaded from data using py-eodms-rapi from the Python console.
+* Continuing to work on vrrc-api and vrrc-insar-hub to get automated order/download up and running.
 
 Mandip - Fixing duap_insar_processor script PR review comments
        - DEM generation automation almost working 
