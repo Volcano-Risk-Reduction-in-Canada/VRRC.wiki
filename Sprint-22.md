@@ -243,4 +243,17 @@ Drew - Writing up feasibility
      - Standing Coverage Working Group Adding Mt Baker 
      - Playing AWS Batch duap_insar_processor
      - Waiting AWS pro-serve 
-     
+
+April 25, 2024
+Tim - 
+
+Mandip - Fixing duap_insar_processor script PR review comments
+       - DEM generation automation almost working 
+       - Raider - progressing but need full day focus to make progress
+       - May 24 DM and ADM visit
+       - Getting familiar with Dash
+       - Working on coherence linear regression model
+
+Drew - Working Earthquake risk applications
+     - Working on presentations for NRCan Emergency Management
+     - Deploy the updated dashboard
