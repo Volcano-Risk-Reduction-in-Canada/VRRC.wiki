@@ -260,3 +260,19 @@ Mandip - Fixing duap_insar_processor script PR review comments
 Drew - Working Earthquake risk applications
      - Working on presentations for NRCan Emergency Management
      - Deploy the updated dashboard
+
+April 30, 2024
+
+Tim - Working on EODMS order download 
+    - How to move SAR raw-data bucket
+    - Bucket replication
+
+Mandip - Working with Dash-leaflet 
+       - implementing raster tiles
+       - managed to show a single image using imageoverlay
+
+Drew - Yesterday gave a presentation DEOC NRCan
+     - Schedule AWS Well architected review
+     - Report writing on Milestone 
+     - Coherence Linear regression model
+
