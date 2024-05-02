@@ -276,3 +276,15 @@ Drew - Yesterday gave a presentation DEOC NRCan
      - Report writing on Milestone 
      - Coherence Linear regression model
 
+May 2, 2024
+Tim - Moved entire SLC archive over to vrrc-dev
+    - started on EODMS order command
+
+Mandip - working on gdal2tiles 
+       - Getting tiles running in dash
+
+Drew - Push approvals for EO forum
+     - Making Deformation response plan
+     - working milestone report
+     - modelling coherence using linear-regression or polynomial fit
+     
