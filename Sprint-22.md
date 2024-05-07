@@ -288,3 +288,19 @@ Drew - Push approvals for EO forum
      - working milestone report
      - modelling coherence using linear-regression or polynomial fit
      
+May 7, 2024
+Tim - Working through EODMS ordering/download
+    - save record id and collection id
+    - next step is to start issuing orders
+    - eodms downloads
+
+Mandip - rastertiles working in basic dash script
+       - Kiluea InSAR results
+       - processing issues with baselines
+       - presenting to ADM 
+
+Drew - Working Describing InSAR system  
+     - Travel to EO Forum
+     - Scheduling 4 week sprints 
+     - duap_insar_processing Batch deployment 
+
