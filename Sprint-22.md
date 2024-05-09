@@ -304,3 +304,19 @@ Drew - Working Describing InSAR system
      - Scheduling 4 week sprints 
      - duap_insar_processing Batch deployment 
 
+May 9, 2023
+
+Tim - working on order download system 
+    - ordering now working
+    - soon image download should be working
+
+Mandip - ADM visit preparations
+       - Added 5M16 to geoserver and vrrc-api
+       - For Kilauea
+       - Draft order for 5M11 and 5M16 4-day repeat
+
+Drew - Prepping
+     - NISAR slides
+     - Deployed latest of dashboard
+     - Reach out Michelle IMO GNSS 
+     - Re Mike Poland 
