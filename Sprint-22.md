@@ -320,3 +320,8 @@ Drew - Prepping
      - Deployed latest of dashboard
      - Reach out Michelle IMO GNSS 
      - Re Mike Poland 
+
+May 14, 2024
+
+Mandip - DM/ADM visit preparations, Temporarily will overlay earthquakes over InSAR in dashboard for Brianna
+       - Implementing rastertiles into VRRC dashboard
