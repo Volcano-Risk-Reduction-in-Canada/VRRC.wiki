@@ -325,3 +325,8 @@ May 14, 2024
 
 Mandip - DM/ADM visit preparations, Temporarily will overlay earthquakes over InSAR in dashboard for Brianna
        - Implementing rastertiles into VRRC dashboard
+
+Tim
+* InSAR HUB image download work in progress
+* Now able to download images from EODMS and upload to S3 via hub
+* Next step: Uploading downloaded image metadata to VRRC API
