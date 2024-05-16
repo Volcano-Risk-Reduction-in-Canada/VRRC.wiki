@@ -330,3 +330,21 @@ Tim
 * InSAR HUB image download work in progress
 * Now able to download images from EODMS and upload to S3 via hub
 * Next step: Uploading downloaded image metadata to VRRC API
+
+May 16, 2024
+Mandip
+    - Added earthquakes to dashboard site view
+    - Reprocessing Edgecumbe InSAR
+    - Working with Dash 
+
+Tim
+    - Working on EODMS downloads
+    - Download from EODMS and push to S3
+    - Next, inform API of download
+
+Drew 
+    - Working on Reykjanes time-series 
+    - Deploying DUAP InSAR Batch
+
+Nick
+    - Still saturated with seismic work
