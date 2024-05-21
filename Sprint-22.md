@@ -348,3 +348,21 @@ Drew
 
 Nick
     - Still saturated with seismic work
+
+May 21, 2024
+Tim 
+    - Chipping away at EODMS order download
+    - Hub can now download data from EODMS 
+    - Next steps, code clean up
+    - Progressing through Well Architected Review Questionnaire
+
+Mandip
+    - Reprocessed some of Edgecumbe IFGs
+    - RasterTiles
+    - Earthquakes in Site View
+
+Drew 
+    - Reykjanes time-series 
+    - M2 report 
+    - CodeDeploy
+    - 
