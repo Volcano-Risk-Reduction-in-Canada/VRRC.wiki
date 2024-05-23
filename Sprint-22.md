@@ -365,4 +365,17 @@ Drew
     - Reykjanes time-series 
     - M2 report 
     - CodeDeploy
-    - 
+
+May 23, 2024
+
+Mandip - Working on Dash Rastertiles
+       - Works with local tiles
+       - testing on s3 tiles
+       - testing latest version of Dash
+      
+Tim - Slow dev last few days
+    - W.A.R. and Peformance review
+
+Drew - Working Reykjanes InSAR time-series 
+     - Prepping for new summer IT student
+     - EO Forum
