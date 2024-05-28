@@ -379,3 +379,9 @@ Tim - Slow dev last few days
 Drew - Working Reykjanes InSAR time-series 
      - Prepping for new summer IT student
      - EO Forum
+
+May 28, 2024
+
+Mandip - Working on Dash Rastertiles
+       - Successfully managed to display S3 hosted png files in our dashboard
+       - Intermittently off this afternoon (May 28) from 1-3 pm EDT
