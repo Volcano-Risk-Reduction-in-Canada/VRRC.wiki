@@ -1,0 +1,72 @@
+# Sprint Notes
+
+## VRRC Dashboard
+- [ ] Implement local and S3 raster tiles - Mandip
+- [ ] Observation Log UI - Mandip
+- [ ] Display full IFG network in time-series tab - Mandip
+- [ ] Site page seismicity - Mandip
+- [ ] Seismicity map not updated on page load - Chloe
+- [ ] Site page, current interferogram string not displayed - Mandip 
+- [ ] Test latest dash version - 
+
+## VRRC API
+- [ ] Implementing a observation log table - Tim
+- [ ] Interferogram and associated table - Tim 
+
+
+## DUAP-InSAR-Processor
+- [ ] Raster Tile processing bug Mercator projection - Mandip
+- [ ] Enable 
+- [ ] Formalize duap-insar-processor DevOps - Tim
+- [ ] Test Batch processing workflow in vrrc-dev - Drew
+
+## Docker-Geoserver
+- Deprecate the use of geoserver - Drew 
+
+
+## VRRC-InSAR-Hub 
+- [ ] Implement EODMS product upload workflow
+    - [x] create database record in SLC table
+    - [x] Implement EODMS Ordering/Download
+        - [ ] Flag to Ignore SpecialHandlingData
+    - [x] Download and move image product to S3
+    - [ ] Create Batch job in AWS to start processing
+- [ ] Implement HyP3 processing/download for test site - Edgecumbe - Mandip - backlog
+     - Try running on eodms-cli ec2 instance
+
+## SAR Data Sources
+- [ ] RCM MOU - Review backlog - Drew
+
+## System Architecture
+- [ ] Dedicated AWS (Staging) Environment - backlog - Tim/Drew
+- [ ] Automate CDK deployment
+    - [x] PosGreSQL
+    - [x] PostGIS - manually implemented on RDS
+    - [x] VRRC API 
+
+    - [ ] VRRC InSAR-Hub - backlog 
+    - [ ] S3 Buckets - backlog 
+    - [ ] VRRC-Dashboard - backlog 
+    - [ ] InSAR Hub - backlog 
+    - [ ] IAM Roles, Security Groups etc., cloudwatch events etc. - backlog  
+
+- [ ] Develop rough cost estimate for API and DB - Tim
+    - [ ] Running $140 USD/month as of Jan 29, 2024 
+    - [ ] Running $106 USD/month as of Feb 26, 2024 
+    - [ ] Running $145 USD/month as of March 18, 2024
+
+
+## Documenting & Reporting
+- [ ] Flow chart for deformation checking and escalation 50% - Drew
+- [ ] Milestone Report due end of Fiscal - Drew/Nick 
+
+
+## Administrative
+- [ ] Defining Global Volcano watch shapefile for CSA - Drew/Nick
+    - [x] High Frequency   - 
+    - [ ] Medium Frequency - on hold 
+    - [ ] Low Frequency    - on hold 
+    - [ ] MOU 
+- [ ] Reach out to Hugo Drouin re: EODMS VAP API 
+- [ ] Draft MOU with U-Bristol Research Team/COMET
+- [ ] INSAR Data sharing EULA - Melanie/Drew
