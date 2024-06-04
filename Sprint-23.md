@@ -70,3 +70,17 @@
 - [ ] Reach out to Hugo Drouin re: EODMS VAP API 
 - [ ] Draft MOU with U-Bristol Research Team/COMET
 - [ ] INSAR Data sharing EULA - Melanie/Drew
+
+
+Scrum Notes:
+
+June 4, 2024
+Drew - Orientation with Chloe
+     - M2 report document
+     - Missing commits from Dashboard
+     - Looking at deploying on VRRC-dev
+     - 
+
+Mandip - fixing DUAP generate rastertiles script
+       - PR for InSAR dashboard
+       - TCP for EarthScope
