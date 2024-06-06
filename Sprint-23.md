@@ -84,3 +84,21 @@ Drew - Orientation with Chloe
 Mandip - fixing DUAP generate rastertiles script
        - PR for InSAR dashboard
        - TCP for EarthScope
+
+
+June 6, 2024
+Drew - Getting Chloe up and running
+     - Working Milestone-2 
+     - Reaching out to AWS
+     - 
+
+Tim - wrapping up InSAR hub and CDK 
+    - Next steps - Dashboard running in CDK
+    - InSAR pair generation logic
+
+Mandip - PR for DUAP - merged and approved
+       - Nearing rastertiles PR for InSAR dashboard
+       - Continuing with site page seismicity
+       - Adding current IFG 
+
+ 
