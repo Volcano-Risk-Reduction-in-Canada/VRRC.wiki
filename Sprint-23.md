@@ -101,4 +101,22 @@ Mandip - PR for DUAP - merged and approved
        - Continuing with site page seismicity
        - Adding current IFG 
 
- 
+ June 11, 2024
+Tim - Dashboard app running in VRRC-DEV
+    - In ECS Fargate, documented in CDK
+    - Task for Dashboard app - migrate config.ini to .env 
+    - Working on Getting IFG table in API
+
+Mandip - Sent PR for RasterTiles - done
+       - Site page seismicity - working through bugs
+       - Adding IFG string
+       - Full IFG in timeseries tab
+       - Reviewing ad-hoc orders
+
+Drew - Waiting to follow up AWS 
+     - RCM 
+     - Follow up CSA image quality team 
+     - Milestone-2 report
+
+Chloe - Fixed EQ seismicity on page load - done
+      - Looking at adding glacier footprints from GEO.ca
