@@ -120,3 +120,20 @@ Drew - Waiting to follow up AWS
 
 Chloe - Fixed EQ seismicity on page load - done
       - Looking at adding glacier footprints from GEO.ca
+
+June 13, 2023
+Tim - Working on API
+    - Logic for IFG metadata
+    - implementing route for possible pairs
+
+Mandip - PR for seismicity on site page with IFG string
+       - Sent RCM OHS order for iceland 
+       - Visualizing full IFG network
+
+Chloe - Working on config.ini to .env
+      - PR open
+      - Changes requested
+
+Drew - Presenting RCM Standard Coverage 
+     - Series meeting with CHIS Reid, AWS 
+     - Field next 1.5 weeks 
