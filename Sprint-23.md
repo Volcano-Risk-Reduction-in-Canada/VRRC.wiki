@@ -136,4 +136,17 @@ Chloe - Working on config.ini to .env
 
 Drew - Presenting RCM Standard Coverage 
      - Series meeting with CHIS Reid, AWS 
-     - Field next 1.5 weeks 
+     - Field next 1.5 weeks
+
+June 13, 2023
+Tim - Working on API
+    - Logic for IFG metadata 
+    - Unit testing
+
+Mandip - CHIS related work
+       - Visualizing full IFG network
+       - Virtual Conference next week (June 25-27)
+
+Chloe - Working on config.ini to .env
+      - Almost finished edits requested
+      - Github action
