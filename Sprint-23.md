@@ -138,7 +138,7 @@ Drew - Presenting RCM Standard Coverage
      - Series meeting with CHIS Reid, AWS 
      - Field next 1.5 weeks
 
-June 13, 2023
+June 18, 2023
 Tim - Working on API
     - Logic for IFG metadata 
     - Unit testing
