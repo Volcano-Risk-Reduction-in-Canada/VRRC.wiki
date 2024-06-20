@@ -150,3 +150,19 @@ Mandip - CHIS related work
 Chloe - Working on config.ini to .env
       - Almost finished edits requested
       - Github action
+
+June 20, 2023
+Tim - Working on API
+    - Logic for IFG metadata 
+    - Works successfully
+    - Out of office morning June 20 appointment
+
+Mandip - Continued CHIS related work
+       - Visualizing full IFG network works
+       - Issues with gen InSAR pairs duap script, debugging
+       - Virtual Conference next week (June 25-27)
+
+Chloe - Github action docker build PR ready
+      - Blocker wotj config.ini, more testing after this PR is approved and merged to main
+      - Found 2 duplicate scripts in duap repo - calcAvgCoh.py and genAvgCohMatrix.py 
+      - 
