@@ -72,86 +72,87 @@
 - [ ] INSAR Data sharing EULA - Melanie/Drew
 
 
-Scrum Notes:
+## Scrum Notes:
 
-June 4, 2024
-Drew - Orientation with Chloe
+### June 4, 2024
+**Drew** - Orientation with Chloe
      - M2 report document
      - Missing commits from Dashboard
      - Looking at deploying on VRRC-dev
-     - 
 
-Mandip - fixing DUAP generate rastertiles script
+**Mandip** - fixing DUAP generate rastertiles script
        - PR for InSAR dashboard
        - TCP for EarthScope
 
 
-June 6, 2024
-Drew - Getting Chloe up and running
+### June 6, 2024
+**Drew** - Getting Chloe up and running
      - Working Milestone-2 
      - Reaching out to AWS
      - 
 
-Tim - wrapping up InSAR hub and CDK 
+**Tim** - wrapping up InSAR hub and CDK 
     - Next steps - Dashboard running in CDK
     - InSAR pair generation logic
 
-Mandip - PR for DUAP - merged and approved
+**Mandip** - PR for DUAP - merged and approved
        - Nearing rastertiles PR for InSAR dashboard
        - Continuing with site page seismicity
        - Adding current IFG 
 
- June 11, 2024
+### June 11, 2024
 Tim - Dashboard app running in VRRC-DEV
     - In ECS Fargate, documented in CDK
     - Task for Dashboard app - migrate config.ini to .env 
     - Working on Getting IFG table in API
 
-Mandip - Sent PR for RasterTiles - done
+**Mandip** - Sent PR for RasterTiles - done
        - Site page seismicity - working through bugs
        - Adding IFG string
        - Full IFG in timeseries tab
        - Reviewing ad-hoc orders
 
-Drew - Waiting to follow up AWS 
+**Drew** - Waiting to follow up AWS 
      - RCM 
      - Follow up CSA image quality team 
      - Milestone-2 report
 
-Chloe - Fixed EQ seismicity on page load - done
+**Chloe** - Fixed EQ seismicity on page load - done
       - Looking at adding glacier footprints from GEO.ca
 
-June 13, 2023
+### June 13, 2023
 Tim - Working on API
     - Logic for IFG metadata
     - implementing route for possible pairs
 
-Mandip - PR for seismicity on site page with IFG string
+**Mandip** - PR for seismicity on site page with IFG string
        - Sent RCM OHS order for iceland 
        - Visualizing full IFG network
 
-Chloe - Working on config.ini to .env
+**Chloe** - Working on config.ini to .env
       - PR open
       - Changes requested
 
-Drew - Presenting RCM Standard Coverage 
+**Drew** - Presenting RCM Standard Coverage 
      - Series meeting with CHIS Reid, AWS 
      - Field next 1.5 weeks
 
-June 18, 2023
+### June 18, 2023
 Tim - Working on API
     - Logic for IFG metadata 
     - Unit testing
 
-Mandip - CHIS related work
+**Mandip** - CHIS related work
        - Visualizing full IFG network
        - Virtual Conference next week (June 25-27)
 
-Chloe - Working on config.ini to .env
+**Chloe** - Working on config.ini to .env
       - Almost finished edits requested
       - Github action
 
-**June 20, 2023**
+**Drew** - In the field
+
+### June 20, 2023
 
 **Tim** - Working on API
     - Logic for IFG metadata 
@@ -167,3 +168,22 @@ Chloe - Working on config.ini to .env
       - Blocker with config.ini, more testing after this PR is approved and merged to main
       - Found 2 duplicate scripts in duap repo - calcAvgCoh.py and genAvgCohMatrix.py 
       - Intermittent issues with wifi/internet in office
+
+**Drew** - In the field
+
+### June 25, 2023
+
+**Tim** - Working on API
+    - Logic for IFG metadata and integrating it into VRRC API
+    - Merged Chloe's PR into main
+
+**Mandip** - Mostly busy with NSF SAGE/GAGE Virtual Workshop (June 25-27)
+       - Time permitting: Go through PR comments regarding IFG pair bugfix
+       - Time permitting: Work on improving security of S3 tiles bucket policy in VRRC-DEV account
+
+**Chloe** - Github action docker build PR is fully complete
+      - config.ini to .env PR is fully complete and approved
+      - Duplicate scripts have been removed
+      - Working on implementing glacial footprints into dashboard and additional work from Drew
+
+**Drew** - In the field
