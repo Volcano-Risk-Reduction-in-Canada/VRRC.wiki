@@ -187,3 +187,18 @@ Tim - Working on API
       - Working on implementing glacial footprints into dashboard and additional work from Drew
 
 **Drew** - In the field
+
+### June 27, 2023
+
+**Tim** - More adjustments to CDK for tiles storage, created new bucket
+    - Continued work on logic for IFG metadata and integrating it into VRRC API, some self-training on SQL
+
+**Mandip** - Mostly busy with NSF SAGE/GAGE Virtual Workshop (June 25-27)
+       - Went through IFG bugfix comments and resubmitted PR for review.
+       - Continue work on visualizing full IFG network
+       - Test Tim's work on CDK for tiles storage and Chloe's latest work on glaciar footprints
+
+**Chloe** - Continued work on implementing glacial footprints, using WMSTileLayer, it works and PR almost ready
+          - Work on summary table
+
+**Drew** - 
