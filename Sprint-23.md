@@ -1,24 +1,30 @@
 # Sprint Notes
 
 ## VRRC Dashboard
-- [ ] Implement local and S3 raster tiles - Mandip
-- [ ] Observation Log UI - Mandip
-- [ ] Display full IFG network in time-series tab - Mandip
-- [ ] Site page seismicity - Mandip
-- [ ] Seismicity map not updated on page load - Chloe
-- [ ] Site page, current interferogram string not displayed - Mandip 
+- [x] Implement local and S3 raster tiles - Mandip
+        - Duap bug for rastertiles
+        - Merge conflicts!
+        - **IAM policy** 
+- [ ] Observation Log UI - Mandip/Chloe
+- [x] Display full IFG network in time-series tab - Mandip
+- [x] Site page seismicity - Mandip
+- [x] Seismicity map not updated on page load - Chloe
+- [x] Site page, current interferogram string not displayed - Mandip 
 - [ ] Test latest dash version - 
+- [ ] Depricated config.ini in favor of .env - Chloe
+- [ ] General refactoring of dashboard python scripts - Chloe
+- [x] Github actions for testing Dockerfile 
 
 ## VRRC API
 - [ ] Implementing a observation log table - Tim
-- [ ] Interferogram and associated table - Tim 
+- [x] Interferogram and associated table - Tim 
 
 
 ## DUAP-InSAR-Processor
-- [ ] Raster Tile processing bug Mercator projection - Mandip
-- [ ] Enable 
+- [x] Raster Tile processing bug Mercator projection - Mandip
 - [ ] Formalize duap-insar-processor DevOps - Tim
-- [ ] Test Batch processing workflow in vrrc-dev - Drew
+- [ ] Convert config.ini to .env
+- [x] Test Batch processing workflow in vrrc-dev - Drew
 
 ## Docker-Geoserver
 - Deprecate the use of geoserver - Drew 
@@ -36,6 +42,7 @@
 
 ## SAR Data Sources
 - [ ] RCM MOU - Review backlog - Drew
+- [x] Approved request RCM data on 12 day revisit for Mt Baker
 
 ## System Architecture
 - [ ] Dedicated AWS (Staging) Environment - backlog - Tim/Drew
@@ -44,20 +51,22 @@
     - [x] PostGIS - manually implemented on RDS
     - [x] VRRC API 
 
-    - [ ] VRRC InSAR-Hub - backlog 
-    - [ ] S3 Buckets - backlog 
-    - [ ] VRRC-Dashboard - backlog 
-    - [ ] InSAR Hub - backlog 
+    - [x] VRRC InSAR-Hub - backlog 
+    - [x] S3 Buckets - backlog 
+    - [x] VRRC-Dashboard - backlog 
     - [ ] IAM Roles, Security Groups etc., cloudwatch events etc. - backlog  
 
 - [ ] Develop rough cost estimate for API and DB - Tim
     - [ ] Running $140 USD/month as of Jan 29, 2024 
     - [ ] Running $106 USD/month as of Feb 26, 2024 
     - [ ] Running $145 USD/month as of March 18, 2024
+    - [ ] Running $154.67 USD/month as of April , 2024
+    - [ ] Running $209.46 USD/month as of May , 2024
+    - [ ] Running $248.00 USD/month as of June , 2024
 
 
 ## Documenting & Reporting
-- [ ] Flow chart for deformation checking and escalation 50% - Drew
+- [x] Flow chart for deformation checking and escalation 50% - Drew
 - [ ] Milestone Report due end of Fiscal - Drew/Nick 
 
 
@@ -69,8 +78,12 @@
     - [ ] MOU 
 - [ ] Reach out to Hugo Drouin re: EODMS VAP API 
 - [ ] Draft MOU with U-Bristol Research Team/COMET
-- [ ] INSAR Data sharing EULA - Melanie/Drew
+- [x] INSAR Data sharing EULA - Melanie/Drew
 
+## Demos
+Mandip - 
+Chloe - 
+Tim - 
 
 ## Scrum Notes:
 
