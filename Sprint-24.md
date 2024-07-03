@@ -30,27 +30,23 @@
         - [ ] Flake8 and Pylint 
 - [ ] General code refactor - Chloe
 - [ ] Local InSAR processing test - Drew
-
-- [ ] Formalize duap-insar-processor DevOps - Tim
-
+- [ ] Check for downlinked orbits and run RCM_orb_filt.py
+- [ ] CDK for running processor in Batch - Tim
+- [ ] Insar sharing release + EULA - Mandip
 
 ## Docker-Geoserver
 - Deprecate the use of geoserver - Drew 
 
 
 ## VRRC-InSAR-Hub 
-- [ ] Implement EODMS product upload workflow
-    - [x] create database record in SLC table
-    - [x] Implement EODMS Ordering/Download
-        - [ ] Flag to Ignore SpecialHandlingData
-    - [x] Download and move image product to S3
-    - [ ] Create Batch job in AWS to start processing
+- [ ] Flag to Ignore SpecialHandlingData in product upload - Tim
+- [ ] Create Batch job in AWS to start processing - Tim
 - [ ] Implement HyP3 processing/download for test site - Edgecumbe - Mandip - backlog
      - Try running on eodms-cli ec2 instance
 
 ## SAR Data Sources
 - [ ] RCM MOU - Review backlog - Drew
-- [x] Approved request RCM data on 12 day revisit for Mt Baker
+- [ ] Add Mount Baker to processing stack - Drew/Mandip
 
 ## System Architecture
 - [ ] Dedicated AWS (Staging) Environment - backlog - Tim/Drew
@@ -62,7 +58,10 @@
     - [x] VRRC InSAR-Hub - backlog 
     - [x] S3 Buckets - backlog 
     - [x] VRRC-Dashboard - backlog 
-    - [ ] IAM Roles, Security Groups etc., cloudwatch events etc. - backlog  
+    - [ ] Batch process for Duap Insar Processor - Tim
+    - [ ] IAM Roles, Security Groups etc., cloudwatch events etc. - backlog
+- [ ] Reviewing AWS ProServe proposal
+- [ ] Reviewing requirements for LZA
 
 - [ ] Develop rough cost estimate for API and DB - Tim
     - [ ] Running $140 USD/month as of Jan 29, 2024 
@@ -74,7 +73,6 @@
 
 
 ## Documenting & Reporting
-- [x] Flow chart for deformation checking and escalation 50% - Drew
 - [ ] Milestone Report due end of Fiscal - Drew/Nick 
 
 
@@ -85,13 +83,12 @@
     - [ ] Low Frequency    - on hold 
     - [ ] MOU 
 - [ ] Reach out to Hugo Drouin re: EODMS VAP API 
-- [ ] Draft MOU with U-Bristol Research Team/COMET
-- [x] INSAR Data sharing EULA - Melanie/Drew
+- [ ] JV Cloud Costs from GSC to CHIS
 
 ## Demos
-Mandip - 
+Mandip - Raster tile processing methodology / processing backlog / changes to dashboard
 Chloe - 
-Tim - 
-Drew - 
+Tim - API changes - Interferogram table / potential pairs / etc
+Drew - Local testing of duap insar processor
 
 ## Scrum Notes:
