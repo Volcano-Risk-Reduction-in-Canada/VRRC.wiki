@@ -1,7 +1,8 @@
 Welcome to the VRRC wiki!
 
 # Sprints
-* **[Sprint 23 - Due June 27, 2024](https://github.com/Volcano-Risk-Reduction-in-Canada/VRRC/wiki/Sprint-23)** (Current)
+* **[Sprint 24 - Due August 1, 2024](https://github.com/Volcano-Risk-Reduction-in-Canada/VRRC/wiki/Sprint-24)** (Current)
+* [Sprint 23 - Due June 27, 2024](https://github.com/Volcano-Risk-Reduction-in-Canada/VRRC/wiki/Sprint-23) (Closed)
 * [Sprint 22 - Due March 14, 2024](https://github.com/Volcano-Risk-Reduction-in-Canada/VRRC/wiki/Sprint-22) (Closed)
 * [Sprint 21 - Due March 14, 2024](https://github.com/Volcano-Risk-Reduction-in-Canada/VRRC/wiki/Sprint-21) (Closed)
 * [Sprint 20 - Due February 22, 2024](https://github.com/Volcano-Risk-Reduction-in-Canada/VRRC/wiki/Sprint-20) (Closed)
