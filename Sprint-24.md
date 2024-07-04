@@ -92,3 +92,15 @@ Tim - API changes - Interferogram table / potential pairs / etc
 Drew - Local testing of duap insar processor
 
 ## Scrum Notes:
+
+July 4th, 2024
+Tim - Working through unit testing IFG table
+
+Drew - Reviewing PR, working milestone
+
+Mandip - Updating dashboard based on vrrc-dev API, new naming structure
+       - Adding commits to seismic site page
+       - Updating RCM orders - orbit source 
+
+Chloe - Glacier footprints and legend functionality
+
