@@ -94,11 +94,11 @@ Drew - Local testing of duap insar processor
 ## Scrum Notes:
 
 ### July 4th, 2024
-**Tim **- Working through unit testing IFG table
+**Tim**- Working through unit testing IFG table
 
 **Drew** - Reviewing PR, working milestone
 
-**Mandip **- Updating dashboard based on vrrc-dev API, new naming structure
+**Mandip**- Updating dashboard based on vrrc-dev API, new naming structure
        - Adding commits to seismic site page
        - Updating RCM orders - orbit source 
 
@@ -108,15 +108,15 @@ Drew - Local testing of duap insar processor
 **Tim** - API unit testing logic 
     - Final routes for IFG table
 
-**Chloe **- VRRC Dashboard legend 
+**Chloe**- VRRC Dashboard legend 
       - legend and table show/hide buttons
 
 
-**Mandip **- Seismic events in site page PR
+**Mandip**- Seismic events in site page PR
        - updating orbit source
        - 
 
-**Drew **- Reviewing PRs
+**Drew**- Reviewing PRs
      - Writing milestone report
      - Training Cost Centre 
      - Implementing GH Actions in duap-insar-processor 
@@ -124,8 +124,8 @@ Drew - Local testing of duap insar processor
 ### July 11, 2024
 **Tim** - 
 
-**Chloe **- 
+**Chloe**- 
 
-**Mandip **- 
+**Mandip**- 
        
 
