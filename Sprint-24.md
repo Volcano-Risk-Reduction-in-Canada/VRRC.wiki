@@ -129,7 +129,7 @@ Drew - Local testing of duap insar processor
 
 **Chloe** - VRRC Dashboard legend done and merged
           - Duap insar repo, working on deprecating config.ini file 
-          - Duap docker container works successfully 
+          - Tested duap docker container, works successfully 
 
 **Mandip** - Meeting AWS to discuss S3 bucket policy
 	   - Possible IFGs in dashboard
