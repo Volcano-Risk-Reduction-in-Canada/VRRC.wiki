@@ -122,10 +122,17 @@ Drew - Local testing of duap insar processor
      - Implementing GH Actions in duap-insar-processor 
 
 ### July 11, 2024
-**Tim** - 
+**Tim** - API unit testing logic 
+        - Final routes for IFG table
+        - query IFG based to beam mode
+        - Will be in Booth street Friday regarding laptop issues
 
-**Chloe**- 
+**Chloe** - VRRC Dashboard legend done and merged
+          - Duap insar repo, working on deprecating config.ini file 
+          - Duap docker container works successfully 
 
-**Mandip**- 
-       
+**Mandip** - Meeting AWS to discuss S3 bucket policy
+	   - Possible IFGs in dashboard
+           - Methodology for processing backlog of RasterTiles
+
 
