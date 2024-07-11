@@ -131,7 +131,7 @@ Drew - Local testing of duap insar processor
           - Duap insar repo, working on deprecating config.ini file 
           - Tested duap docker container, works successfully 
 
-**Mandip** - Meeting AWS to discuss S3 bucket policy
+**Mandip** - Meeting with AWS to discuss S3 bucket policy
 	   - Possible IFGs in dashboard
            - Methodology for processing backlog of RasterTiles
 
