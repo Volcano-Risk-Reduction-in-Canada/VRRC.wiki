@@ -135,4 +135,20 @@ Drew - Local testing of duap insar processor
 	   - Possible IFGs in dashboard
            - Methodology for processing backlog of RasterTiles
 
+### July 16, 2024
+**Tim** - IFG table implemented in VRRC-API
+        - Additional IFG table functions
 
+**Mandip** - Visualize possible IFGs
+           - Issue with RCM order at Kilauea
+           - Rastertile backlog methodology
+           - presigned URLs
+
+**Chloe** - refactoring duap_insar_processor repo
+          - remove config.ini
+          - adding unit tests
+ 
+**Drew** - code review
+         - budget forecasting
+         - writing dry reports
+      
