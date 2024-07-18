@@ -151,4 +151,20 @@ Drew - Local testing of duap insar processor
 **Drew** - code review
          - budget forecasting
          - writing dry reports
-      
+    
+
+July 18th, 2024
+**Tim** - SLC potential pairs
+        - 5 most recent pairs
+
+**Chloe** - working on converting start.sh to start.py
+
+**Mandip** - Working on wildfire CHIS work
+           - Rastertile backlog methodology
+           - Pre-signed S3 urls
+
+**Drew** - Presigned S3 urls 
+         - Report writing
+         - Budget 
+         - 
+
