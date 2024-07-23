@@ -167,4 +167,17 @@ July 18th, 2024
          - Report writing
          - Budget 
          - 
+July 23, 2024
+**Tim** - implemented auto pairs route in API
+        - API solution for coherence matrix
+
+**Drew** - Preparing presentation to ADM/DM visit next week
+         - AWS Pro Services contract 
+         - Cloud Science Enablement Team - opening convo 
+         
+**Mandip** - CHIS related work 
+           - Potential Pairs PR
+           - InSAR sharing release
+           - presigned URLs 
+           - backlog of rastertiles
 
