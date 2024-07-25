@@ -181,3 +181,18 @@ July 23, 2024
            - presigned URLs 
            - backlog of rastertiles
 
+
+July 25, 2024
+**Mandip** - Completed InSAR sharing release PR
+           - Working on CHIS related work until Monday
+           - Presigned URLs
+           - RasterTile backlog
+
+**Tim** - Working on potential and existing InSAR pairs in 
+        - Copying over archive of interferograms
+        - Cataloging interferograms in API
+
+**Drew** - Reached out Science Cloud Enablement Team 
+         - Prepping presentation for ADM visit 
+         - Signed URLs today
+         - Add duap_insar_processor github actions
