@@ -196,3 +196,20 @@ July 25, 2024
          - Prepping presentation for ADM visit 
          - Signed URLs today
          - Add duap_insar_processor github actions
+
+July 30, 2024 
+**Tim** - changes to IFG model in API/database
+        - working on copying legacy IFG records into db
+
+**Mandip** - CHIS work 
+           - Rastertile backlog 
+           - presigned URLs
+           - Kilauea results
+
+**Drew** - Delegation training
+         - out this morning for health assessment
+         - working on Milestone report 
+         - Presentation on Friday ADM visit
+
+
+
