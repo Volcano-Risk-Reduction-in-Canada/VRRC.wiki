@@ -211,5 +211,16 @@ July 30, 2024
          - working on Milestone report 
          - Presentation on Friday ADM visit
 
+August 1, 2024
+**Tim** - Changes to IFG table live in Dev
+        - importing existing IFG pairs into IFG records
+        - potential SLC pairs route
 
+**Mandip** - CHIS work
+           - RasterTiles backlog processing
+           - Starting on Pre-signed URLs
+           - Process Kilauea 
 
+**Drew** - Prepping presentation for SADM visit 
+         - Signed URLs today
+         - Add duap_insar_processor github actions
