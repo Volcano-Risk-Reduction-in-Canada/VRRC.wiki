@@ -2,24 +2,23 @@
 
 ## VRRC Dashboard
 - [x] Implement local and S3 raster tiles - Mandip
-        - Merge conflicts!
         - **IAM policy** 
 - [ ] Observation Log UI - Mandip/Chloe
-- [ ] Display full IFG network in time-series tab - Mandip
-- [ ] Site page seismicity - Mandip
-- [ ] Site page, current interferogram string not displayed - Mandip 
-- [ ] Legends for overview/site page - Chloe
+- [x] Display full IFG network in time-series tab - Mandip
+- [x] Site page seismicity - Mandip
+- [x] Site page, current interferogram string not displayed - Mandip 
+- [x] Legends for overview/site page - Chloe
 - [ ] Test latest dash version - Mandip
-- [ ] Update summary table on page load - Chloe
+- [x] Update summary table on page load - Chloe
 - [ ] Bilingual dashboard - 
 - [ ] Add GC upper left logo - 
 
 ## VRRC API
 - [ ] Implementing a observation log table - Tim
-- [ ] Interferogram and associated table - Tim 
-        - [ ] Add orbitdatasource (Downlinked vs Definitive)
+- [x] Interferogram and associated table - Tim 
+        - [ ] Add orbitdatasource (Downlinked vs Definitive vs unknown)
 - [ ] Implement coherence matrix route - Tim 
-- [ ] Implement potential pairs route - Tim 
+- [x] Implement potential pairs route - Tim 
 
 
 ## DUAP-InSAR-Processor
@@ -30,9 +29,9 @@
         - [ ] Flake8 and Pylint 
 - [ ] General code refactor - Chloe
 - [ ] Local InSAR processing test - Drew
-- [ ] Check for downlinked orbits and run RCM_orb_filt.py
+- [ ] Check for downlinked orbits and run RCM_orb_filt.py - Mandip
 - [ ] CDK for running processor in Batch - Tim
-- [ ] Insar sharing release + EULA - Mandip
+- [x] Insar sharing release + EULA - Mandip
 
 ## Docker-Geoserver
 - Deprecate the use of geoserver - Drew 
@@ -46,7 +45,7 @@
 
 ## SAR Data Sources
 - [ ] RCM MOU - Review backlog - Drew
-- [ ] Add Mount Baker to processing stack - Drew/Mandip
+- [x] Add Mount Baker to processing stack - Drew/Mandip
 
 ## System Architecture
 - [ ] Dedicated AWS (Staging) Environment - backlog - Tim/Drew
@@ -59,9 +58,9 @@
     - [x] S3 Buckets - backlog 
     - [x] VRRC-Dashboard - backlog 
     - [ ] Batch process for Duap Insar Processor - Tim
-    - [ ] IAM Roles, Security Groups etc., cloudwatch events etc. - backlog
-- [ ] Reviewing AWS ProServe proposal
-- [ ] Reviewing requirements for LZA
+
+- [ ] Reviewing AWS ProServe proposal - blocked
+- [ ] Reviewing requirements for LZA - blocked
 
 - [ ] Develop rough cost estimate for API and DB - Tim
     - [ ] Running $140 USD/month as of Jan 29, 2024 
@@ -70,6 +69,7 @@
     - [ ] Running $154.67 USD/month as of April , 2024
     - [ ] Running $209.46 USD/month as of May , 2024
     - [ ] Running $248.00 USD/month as of June , 2024
+    - [ ] Running $288.00 USD/month as of July , 2024
 
 
 ## Documenting & Reporting
@@ -83,7 +83,7 @@
     - [ ] Low Frequency    - on hold 
     - [ ] MOU 
 - [ ] Reach out to Hugo Drouin re: EODMS VAP API 
-- [ ] JV Cloud Costs from GSC to CHIS
+- [x] JV Cloud Costs from GSC to CHIS
 
 ## Demos
 Mandip - Raster tile processing methodology / processing backlog / changes to dashboard
