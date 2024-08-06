@@ -1,0 +1,94 @@
+# Sprint Notes
+
+## VRRC Dashboard
+- [ ] Implement S3 raster tiles s3 signed urls - Mandip/Drew
+- [ ] Observation Log UI - Mandip/Drew
+        - [ ] Design session - Drew 
+- [ ] Test latest dash version - Mandip
+- [ ] Bilingual dashboard - 
+- [ ] Add GC upper left logo - Mandip
+- [ ] Implement CI/CD - 
+
+## VRRC API
+- [ ] Implementing a observation log table - Tim
+- [x] Interferogram table - Tim 
+        - [ ] Add orbitdatasource (Downlinked vs Definitive vs unknown)
+        - [x] Automatically generated pairs *5 pairs default 
+- [ ] Implement coherence matrix route - Tim 
+- [ ] Implement potential pairs route - Tim 
+- [ ] Populate legacy processed interferograms
+
+
+## DUAP-InSAR-Processor
+- [ ] Process backlog of rastertiles (landmass sandbox) - Mandip
+        - [ ] Add displacement map rastertiles - new colour table required
+- [ ] Convert config.ini to .env - Chloe 
+- [ ] Github actions 
+        - [ ] Action for Docker Container build - Drew
+        - [ ] Flake8 and Pylint - Drew 
+- [ ] General code refactor - Chloe
+- [ ] Local InSAR processing test - Drew
+- [ ] Check for downlinked orbits and run RCM_orb_filt.py - Mandip - Backlog
+- [ ] CDK for running processor in Batch - Tim
+- [ ] Develop manual time-series workflow - Mandip/Drew
+
+## Docker-Geoserver
+- Deprecate the use of geoserver - Drew 
+
+
+## VRRC-InSAR-Hub 
+- [ ] Flag to Ignore SpecialHandlingData in product upload - Tim
+- [ ] Create Batch job in AWS to start processing - Tim
+        - [ ] Create New IFG record
+        - [ ] Logic to run processing
+
+- [ ] Implement HyP3 processing/download for test site - Edgecumbe - Mandip - backlog
+     - Try running on eodms-cli ec2 instance
+
+## SAR Data Sources
+- [ ] RCM MOU - Review backlog - Drew
+- [ ] Re-process all Reykjanes 5M4 data with definitive orbits - Mandip
+
+## System Architecture
+- [ ] Dedicated AWS (Staging) Environment - backlog - Tim/Drew
+- [ ] Automate CDK deployment
+    - [x] PosGreSQL
+    - [x] PostGIS - manually implemented on RDS
+    - [x] VRRC API 
+
+    - [x] VRRC InSAR-Hub
+    - [x] S3 Buckets
+    - [x] VRRC-Dashboard
+    - [ ] Batch process for Duap Insar Processor - Tim
+
+- [ ] Reviewing AWS ProServe proposal - blocked
+- [ ] Reviewing requirements for LZA - blocked
+- [ ] Investigate CI/CD Pipelines
+
+- [ ] Develop rough cost estimate for API and DB - Tim
+    - [ ] Running $140 USD/month as of Jan 29, 2024 
+    - [ ] Running $106 USD/month as of Feb 26, 2024 
+    - [ ] Running $145 USD/month as of March 18, 2024
+    - [ ] Running $154.67 USD/month as of April , 2024
+    - [ ] Running $209.46 USD/month as of May , 2024
+    - [ ] Running $248.00 USD/month as of June , 2024
+    - [ ] Running $288.00 USD/month as of July , 2024
+
+
+## Documenting & Reporting
+- [ ] Milestone Report due end of Fiscal - Drew/Nick 
+
+
+## Administrative
+- [ ] Reach out to Hugo Drouin re: EODMS VAP API - backlog
+- [ ] Start engagement with SSC Science Cloud Enablement
+- [ ] Request access to AWS LZA environment - Drew/Tim
+
+
+## Demos
+Mandip - Observation Log
+Chloe - 
+Tim - InSAR Hub - queueing new processing, Dashboard coherence table
+Drew - Reykjanes InSAR Time-series (downlinked vs definitive)
+
+## Scrum Notes:
