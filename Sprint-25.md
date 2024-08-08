@@ -92,3 +92,16 @@ Tim - InSAR Hub - queueing new processing, Dashboard coherence table
 Drew - Reykjanes InSAR Time-series (downlinked vs definitive)
 
 ## Scrum Notes:
+
+August 8th, 2024
+Mandip - Reviewing pre-signed s3 URLs
+       - Working on Rastertile generation in batches
+       - Creating a new site for Reykjanes
+       - Reprocessing definitive pairs
+
+Tim - Working on SLC handling on InSAR Hub - special handling
+    - reviewing pre-signed URLs PR
+
+Drew - Finished pre-signed URLs in VRRC dashboard
+     - Added code qc actions to duap_insar_processor
+     - LZA environment Cloud intake form
