@@ -105,3 +105,9 @@ Tim - Working on SLC handling on InSAR Hub - special handling
 Drew - Finished pre-signed URLs in VRRC dashboard
      - Added code qc actions to duap_insar_processor
      - LZA environment Cloud intake form
+
+August 13, 2024
+Drew - Finish s3 signed url PR fixes
+     - Requested Dev LZA environment
+     - Reaching out to AWS TAM re: s3 cost optimization
+     - Milestone and final report writing
