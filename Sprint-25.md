@@ -111,3 +111,7 @@ Drew - Finish s3 signed url PR fixes
      - Requested Dev LZA environment
      - Reaching out to AWS TAM re: s3 cost optimization
      - Milestone and final report writing
+
+Tim  - Deployed new Insar Hub version with special_handling_required fix
+     - Further PR review (s3 signed URLs)
+     - Start looking at automatically creating "status: new" interferogram records via Insar Hub
