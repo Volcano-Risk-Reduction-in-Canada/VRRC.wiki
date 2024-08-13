@@ -115,3 +115,7 @@ Drew - Finish s3 signed url PR fixes
 Tim  - Deployed new Insar Hub version with special_handling_required fix
      - Further PR review (s3 signed URLs)
      - Start looking at automatically creating "status: new" interferogram records via Insar Hub
+
+Mandip - Working on Rastertile generation in batches
+       - Further PR review (s3 signed URLs)
+       - Reprocessing definitive pairs
