@@ -119,3 +119,19 @@ Tim  - Deployed new Insar Hub version with special_handling_required fix
 Mandip - Working on Rastertile generation in batches
        - Further PR review (s3 signed URLs)
        - Reprocessing definitive pairs
+
+August 15, 2024 
+Tim - Adding SLC Orbit Data source field
+    - Logic for IFG record status (i.e. new) 
+
+Drew - Fixes to Dashboard PR 
+     - Milestone report 
+     - Chilcotin RCM processing
+     - Reykjanes MSBAS Processing 
+     - AWS Batch DUAP InSAR Processor
+
+Mandip - Continuing Rastertile backlog batches 60-70%
+       - Reviewing Dahsboard PR
+       - Reprocessing Reykjanes 
+       - GC Logo in VRRC Dashboard
+
