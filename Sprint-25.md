@@ -135,3 +135,25 @@ Mandip - Continuing Rastertile backlog batches 60-70%
        - Reprocessing Reykjanes 
        - GC Logo in VRRC Dashboard
 
+
+August 22, 2024
+Tim - New IFG record updates 
+    - Now based on unique SLC ID
+    - integrating changes into InSAR Hub
+
+Chloe - Working on DUAP InSAR Processor
+      - Cleaning up code and making changes
+
+Mandip - RasterTiles for Reykjanes 5M4 
+       - Adding GC logo to Dashboard
+       - Next - test latest Dash version
+       - Meeting about Chilcotin Landslide
+
+Drew - Reykjanes Deformation Time-series 
+     - Chilcotin landslide monitoring
+     - Working through Milestone report
+     - Reviewing papers and reports
+
+
+
+
