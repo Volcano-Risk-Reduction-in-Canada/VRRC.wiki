@@ -154,6 +154,21 @@ Drew - Reykjanes Deformation Time-series
      - Working through Milestone report
      - Reviewing papers and reports
 
+August 27, 2024 
+Mandip - GC logo Dashboard PR 
+       - Testing latest dash version
+       - 2x new Reykjanes reprocess scenes (Definitive) 
+       - Processing Kilauea
+       - Migrate rastertiles from landmass sandbox to vrrc-dev
+
+Chloe - Working through duap-insar-processor
+
+Drew - Working through Reykjanes data sharing
+     - Doubtful move forward with AWS pro services
+     - Milestone report and reviewing publications
+     - RCM Standard Coverage Orders submission
+
+
 
 
 
