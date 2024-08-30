@@ -168,7 +168,14 @@ Drew - Working through Reykjanes data sharing
      - Milestone report and reviewing publications
      - RCM Standard Coverage Orders submission
 
+August 29, 2024 
+Tim - Continuing IFG initial pairs working InSAR hub
 
+Drew - Helping Chloe work through duap_insar_processor 
 
+Chloe - Working through duap_insar_processor
+      - Volcano Interp workbench
 
-
+Mandip - 2x Reykjanes scenes processed
+       - Processing Kilauea
+       - 
