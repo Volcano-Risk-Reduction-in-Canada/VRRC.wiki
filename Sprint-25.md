@@ -1,18 +1,19 @@
 # Sprint Notes
 
 ## VRRC Dashboard
-- [ ] Implement S3 raster tiles s3 signed urls - Mandip/Drew
-- [ ] Observation Log UI - Mandip/Drew
-        - [ ] Design session - Drew 
+- [x] Implement S3 raster tiles s3 signed urls - Mandip/Drew
+- [ ] Observation Log UI - Mandip/Drew/Chloe
+        - [x] Design session - Chloe/Drew 
 - [ ] Test latest dash version - Mandip
 - [ ] Bilingual dashboard - 
-- [ ] Add GC upper left logo - Mandip
+- [x] Add GC upper left logo - Mandip
 - [ ] Implement CI/CD - 
 
 ## VRRC API
 - [ ] Implementing a observation log table - Tim
+    - [ ] Define observation data model
 - [x] Interferogram table - Tim 
-        - [ ] Add orbitdatasource (Downlinked vs Definitive vs unknown)
+        - [x] Add orbitdatasource (Downlinked vs Definitive vs unknown)
         - [x] Automatically generated pairs *5 pairs default 
 - [ ] Implement coherence matrix route - Tim 
 - [ ] Implement potential pairs route - Tim 
@@ -20,12 +21,13 @@
 
 
 ## DUAP-InSAR-Processor
-- [ ] Process backlog of rastertiles (landmass sandbox) - Mandip
-        - [ ] Add displacement map rastertiles - new colour table required
-- [ ] Convert config.ini to .env - Chloe 
-- [ ] Github actions 
-        - [ ] Action for Docker Container build - Drew
-        - [ ] Flake8 and Pylint - Drew 
+- [x] Process backlog of rastertiles (landmass sandbox) - Mandip
+        - [ ] Add displacement map rastertiles - new colour table required - backlog
+- [x] Convert config.ini to .env - Chloe 
+- [x] Github actions 
+        - [x] Action for Docker Container build - Drew
+        - [x] Flake8 and Pylint - Drew 
+        - [ ] Fix Flake8 and PyLint Errors - 
 - [ ] General code refactor - Chloe
 - [ ] Local InSAR processing test - Drew
 - [ ] Check for downlinked orbits and run RCM_orb_filt.py - Mandip - Backlog
@@ -37,9 +39,10 @@
 
 
 ## VRRC-InSAR-Hub 
-- [ ] Flag to Ignore SpecialHandlingData in product upload - Tim
+- [x] Record SpecialHandlingFlag in SLC Table - Tim
+- [x] Set OrbitDataSource in SLC table - Tim
 - [ ] Create Batch job in AWS to start processing - Tim
-        - [ ] Create New IFG record
+        - [x] Create New IFG record
         - [ ] Logic to run processing
 
 - [ ] Implement HyP3 processing/download for test site - Edgecumbe - Mandip - backlog
@@ -47,7 +50,7 @@
 
 ## SAR Data Sources
 - [ ] RCM MOU - Review backlog - Drew
-- [ ] Re-process all Reykjanes 5M4 data with definitive orbits - Mandip
+- [x] Re-process all Reykjanes 5M4 data with definitive orbits - Mandip
 
 ## System Architecture
 - [ ] Dedicated AWS (Staging) Environment - backlog - Tim/Drew
@@ -62,8 +65,7 @@
     - [ ] Batch process for Duap Insar Processor - Tim
 
 - [ ] Reviewing AWS ProServe proposal - blocked
-- [ ] Reviewing requirements for LZA - blocked
-- [ ] Investigate CI/CD Pipelines
+- [ ] Reviewing requirements for LZA - 
 
 - [ ] Develop rough cost estimate for API and DB - Tim
     - [ ] Running $140 USD/month as of Jan 29, 2024 
@@ -73,6 +75,7 @@
     - [ ] Running $209.46 USD/month as of May , 2024
     - [ ] Running $248.00 USD/month as of June , 2024
     - [ ] Running $288.00 USD/month as of July , 2024
+    - [ ] Running $354.17 USD/Month as of August, 2024
 
 
 ## Documenting & Reporting
