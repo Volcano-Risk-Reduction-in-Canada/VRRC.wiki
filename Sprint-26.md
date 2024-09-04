@@ -85,9 +85,9 @@
 
 
 ## Demos
-Mandip - 
-Chloe - Dashboard updates
-Tim - S3 costs or API side of observation log
-Drew - AWS batch
+- Mandip - 
+- Chloe - Dashboard updates
+- Tim - S3 costs or API side of observation log
+- Drew - AWS batch
 
 ## Scrum Notes:
