@@ -1,0 +1,93 @@
+# Sprint Notes
+
+## VRRC Dashboard
+- [ ] Observation Log UI - Drew/Chloe
+- [ ] Enhance GC Look and Feel Elements - Chloe
+- [ ] Test latest dash version - backlog - Mandip
+- [ ] Bilingual dashboard - backlog
+- [ ] Implement CI/CD - 
+
+## VRRC API
+- [ ] Implementing a observation log table - Tim
+    - [ ] Define observation data model
+- [ ] Implement coherence matrix route - backlog - Tim 
+- [ ] Implement potential pairs route - backlog - Tim 
+- [ ] Populate legacy processed interferograms - backlog - Tim 
+
+
+## DUAP-InSAR-Processor
+- [ ] Deploy to AWS Batch - Drew/Chloe
+- [ ] CDK for running processor in Batch - Tim
+- [x] Process backlog of rastertiles (landmass sandbox) - Mandip
+        - [ ] Add displacement map rastertiles - new colour table required - backlog
+- [x] Convert config.ini to .env - Chloe 
+- [x] Github actions 
+        - [x] Action for Docker Container build - Drew
+        - [x] Flake8 and Pylint - Drew 
+        - [ ] Fix Flake8 and PyLint Errors/ignore gdal_2_tiles_vrrc.py - backlog
+- [ ] Check for downlinked orbits and run RCM_orb_filt.py - Mandip - Backlog
+- [ ] Develop manual time-series workflow - Backlog - Mandip/Drew
+- [ ] Reprocessing Reykjanes with 0 or minimal baseline optimization - Mandip
+
+
+## Docker-Geoserver
+- [ ] Deprecate the use of geoserver - Drew 
+
+
+## VRRC-InSAR-Hub 
+- [ ] Create Batch job in AWS to start processing - Tim
+
+
+## SAR Data Sources
+- [ ] RCM MOU - Review backlog - Drew
+
+
+## System Architecture
+- [ ] Dedicated AWS (Staging) Environment - backlog - Tim/Drew
+- [ ] Automate CDK deployment
+    - [x] PosGreSQL
+    - [x] PostGIS - manually implemented on RDS
+    - [x] VRRC API 
+    - [x] VRRC InSAR-Hub
+    - [ ] S3 Buckets
+    - [x] VRRC-Dashboard
+    - [ ] Batch process for Duap Insar Processor - Tim
+
+- [ ] Optimize S3 storage classes - Tim
+    - [ ] Mohamed Amoura AWS Rep
+    - [ ] Reorganize S3 files - Tim 
+         - [ ] Consolidate raw data bucket everything into A4200_Volcano folders
+         - [ ] Migrate raster tiles from vrrc-insar-store-dev to vrrc-insar-tiles-store-dev
+
+
+- [ ] Develop rough cost estimate for API and DB - Tim
+    - [ ] Running $140 USD/month as of Jan 29, 2024 
+    - [ ] Running $106 USD/month as of Feb 26, 2024 
+    - [ ] Running $145 USD/month as of March 18, 2024
+    - [ ] Running $154.67 USD/month as of April , 2024
+    - [ ] Running $209.46 USD/month as of May , 2024
+    - [ ] Running $248.00 USD/month as of June , 2024
+    - [ ] Running $288.00 USD/month as of July , 2024
+    - [ ] Running $354.17 USD/Month as of August, 2024
+
+
+## Documenting & Reporting
+- [ ] Milestone Report due end of Fiscal - Drew/Nick 
+
+
+## Administrative
+- [ ] Reviewing AWS ProServe proposal - in progress
+- [ ] Reviewing requirements for LZA - 
+- [ ] Start engagement with SSC Science Cloud Enablement
+- [ ] Request access to AWS LZA environment - Drew/Tim
+
+- [ ] Reach out to Hugo Drouin re: EODMS VAP API - backlog
+
+
+## Demos
+Mandip - 
+Chloe - Dashboard updates
+Tim - S3 costs or API side of observation log
+Drew - AWS batch
+
+## Scrum Notes:
