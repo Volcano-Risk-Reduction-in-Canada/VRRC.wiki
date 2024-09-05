@@ -91,3 +91,18 @@
 - Drew - AWS batch
 
 ## Scrum Notes:
+2024-09-05
+Tim - Working on S3 bucket optimization/lifecycle policies
+    - Away until Wed Sept-11
+
+Mandip - Added new sites to stack 
+       - After Friday, away until Oct 1
+
+Chloe - Continuing duap_insar_processor
+      - ECR uploading working
+      - Working on getting batch working
+      - Observation Log UI data model diagram
+
+Drew - AWS Batch running
+
+
