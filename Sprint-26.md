@@ -106,10 +106,10 @@ Chloe - Continuing duap_insar_processor
 Drew - AWS Batch running
 
 2024-09-12
-Tim - Working on S3 CDK config - bringing tiles bucket under CDK management and configuring lifecycle policies
-Chloe - Working on dashboard UI, implementing observation log. Also monitoring AWS costs and posting costs daily in Slack.
+* Tim - Working on S3 CDK config - bringing tiles bucket under CDK management and configuring lifecycle policies
+* Chloe - Working on dashboard UI, implementing observation log. Also monitoring AWS costs and posting costs daily in Slack.
 
 2024-09-17
-Tim - Testing out life cycle policies, deploying policies via CDK. Starting work on observation log API.
-Chloe - Finishing up observation log UI, other misc improvements to Workbench (such as clicking top-left logo to navigate to homepage)
+* Tim - Testing out life cycle policies, deploying policies via CDK. Starting work on observation log API.
+* Chloe - Finishing up observation log UI, other misc improvements to Workbench (such as clicking top-left logo to navigate to homepage)
 
