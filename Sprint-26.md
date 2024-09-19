@@ -113,3 +113,8 @@ Drew - AWS Batch running
 * Tim - Testing out life cycle policies, deploying policies via CDK. Starting work on observation log API.
 * Chloe - Finishing up observation log UI, other misc improvements to Workbench (such as clicking top-left logo to navigate to homepage)
 
+2024-09-19
+* Tim - Implemented User table, continuing to build out API logic for observations and users
+* Chloe - Done observation log and redesign UI - working through PEP8 errors 
+ 
+
