@@ -117,4 +117,20 @@ Drew - AWS Batch running
 * Tim - Implemented User table, continuing to build out API logic for observations and users
 * Chloe - Done observation log and redesign UI - working through PEP8 errors 
  
+2024-09-24
+* Tim - Observation Log API, pytest-testing
+      - playing around with S3 lifecycle policies
+      - Testing bucket policy application in CDK
+
+* Drew - Getting back from holidays - email backlog
+       - SSC Cloud Science Enablement Team 
+       - IGARSS Abstracts 
+       - Dashboard PR Review
+
+* Chloe - Workbench re-design 
+        - Observation log UI complete
+        - Changes to overview page summary table
+
+
+
 
