@@ -2,7 +2,7 @@
 
 ## VRRC Dashboard
 - [ ] Observation Log UI - Drew/Chloe
-- [ ] Enhance GC Look and Feel Elements - Chloe
+- [x] Enhance GC Look and Feel Elements - Chloe
 - [ ] Test latest dash version - backlog - Mandip
 - [ ] Bilingual dashboard - backlog
 - [ ] Implement CI/CD - 
@@ -16,8 +16,8 @@
 
 
 ## DUAP-InSAR-Processor
-- [ ] Deploy to AWS Batch - Drew/Chloe
-- [ ] CDK for running processor in Batch - Tim
+- [x] Deploy to AWS Batch - Drew/Chloe
+- [ ] CDK for running processor in Batch - backlog - Tim
 - [x] Process backlog of rastertiles (landmass sandbox) - Mandip
         - [ ] Add displacement map rastertiles - new colour table required - backlog
 - [x] Convert config.ini to .env - Chloe 
@@ -49,12 +49,12 @@
     - [x] PostGIS - manually implemented on RDS
     - [x] VRRC API 
     - [x] VRRC InSAR-Hub
-    - [ ] S3 Buckets
+    - [x] S3 Buckets
     - [x] VRRC-Dashboard
     - [ ] Batch process for Duap Insar Processor - Tim
 
 - [ ] Optimize S3 storage classes - Tim
-    - [ ] Mohamed Amoura AWS Rep
+    - [x] Mohamed Amoura AWS Rep
     - [ ] Reorganize S3 files - Tim 
          - [ ] Consolidate raw data bucket everything into A4200_Volcano folders
          - [ ] Migrate raster tiles from vrrc-insar-store-dev to vrrc-insar-tiles-store-dev
@@ -69,6 +69,7 @@
     - [ ] Running $248.00 USD/month as of June , 2024
     - [ ] Running $288.00 USD/month as of July , 2024
     - [ ] Running $354.17 USD/Month as of August, 2024
+    - [ ] Running $437.00 USD/Month as of September, 2024
 
 
 ## Documenting & Reporting
@@ -78,7 +79,7 @@
 ## Administrative
 - [ ] Reviewing AWS ProServe proposal - in progress
 - [ ] Reviewing requirements for LZA - 
-- [ ] Start engagement with SSC Science Cloud Enablement
+- [x] Start engagement with SSC Science Cloud Enablement
 - [ ] Request access to AWS LZA environment - Drew/Tim
 
 - [ ] Reach out to Hugo Drouin re: EODMS VAP API - backlog
