@@ -132,6 +132,13 @@ Drew - AWS Batch running
         - Observation log UI complete
         - Changes to overview page summary table
 
+2024-01-10
+* Chloe - PR for duap-insar-processor
+        - Fixing pep errors linting errors
+        - PR for dashboard
+
+* Drew - 1-pager Giovanni at DRDC 
+       - Follow up with AWS 
 
 
 
