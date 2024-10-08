@@ -84,3 +84,19 @@
 
 ## Scrum Notes:
 
+October 8th, 2024
+Chloe - Focussing OpenDRR
+      - Temporary button issue vrrc-dashboard
+      - Leave InSAR Pairs all issue for later
+
+Mandip - AWS Conference Tomorrow (Wednesday)
+       - GSC Field Trip Ottawa (Thursday)
+       - Moving Raster Tiles to correct bucket
+
+Drew - Working on VRRC 1-pager
+     - Milestone/Final Report
+     - Time-series Reykjanes no-baseopt
+
+
+
+
