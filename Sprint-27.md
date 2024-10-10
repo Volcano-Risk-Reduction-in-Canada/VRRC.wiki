@@ -100,7 +100,8 @@ Drew - Working on VRRC 1-pager
 October 10th, 2024
 Chloe - added new temporary button to fetch latest csv files
 
-Drew - 
+Drew - Reviewing Dashboard and Duap_insar_processor PRs
+     - NISAR Early Adopters workshop
 
 
 
