@@ -103,6 +103,19 @@ Chloe - added new temporary button to fetch latest csv files
 Drew - Reviewing Dashboard and Duap_insar_processor PRs
      - NISAR Early Adopters workshop
 
+October 22, 2024
+Tim - Back from leave
+    - looking into InSAR Hub getting auto processing working
+    - Look into cloudwatch logs 
 
+Mandip - Transferring rastertiles s3 to s3
+       - finished slides for securewatch
+       - investigating right sized ec2 instance
 
+Chloe - Finished AI detecting research articles for AI detection
+
+Drew - Working 
+     - Report writing
+     - Batch jobs costs 
+     - reaching out to Mohammed Amoura
 
