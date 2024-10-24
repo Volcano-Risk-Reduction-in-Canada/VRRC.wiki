@@ -119,3 +119,17 @@ Drew - Working
      - Batch jobs costs 
      - reaching out to Mohammed Amoura
 
+October 24, 2024
+Tim - Working on changes on InSAR hub - create IFG record
+    - Change API/HUB/CDK to trigger auto processing
+
+Chloe - Running AI detection script
+
+Mandip - Migrating Rastertiles in S3 buckets
+       - Using larger instances with cloud9
+       - EC2 instance cost optimization exercise for Batch
+
+Drew - Roughly AWS batch optimization
+     - Report writing, paper writing
+     - AWS proserve/operationalization coordination
+     
