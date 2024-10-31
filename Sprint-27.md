@@ -1,31 +1,31 @@
 # Sprint Notes
 
 ## VRRC Dashboard
-- [ ] Temporary button to update coherence_matrix/baseline/Insar_pairs csv files - Chloe
-- [ ] Learn and redeploy InSAR Dashboard - Chloe
+- [x] Temporary button to update coherence_matrix/baseline/Insar_pairs csv files - Chloe
+- [ ] Learn and redeploy InSAR Dashboard - remove - Chloe
 - [ ] Observation Log UI - backlog - Drew/Chloe
 - [ ] Test latest dash version - backlog - Mandip
-- [ ] Bilingual dashboard - backlog
-- [ ] Implement CI/CD - 
+- [ ] Bilingual dashboard - backlog\
+- [ ] Change status to 'unassigned' after threshold
 
 ## VRRC API
-- [ ] Implementing a observation log table - backlog - Tim
-    - [ ] Define observation data model
+- [ ] Implementing a observation log table 50% complete - backlog - Tim
+    - [x] Define observation data model -Tim /Chloe
 - [ ] Implement coherence matrix route - backlog - Tim 
 - [ ] Implement baselines route - backlog - Tim 
 - [ ] Implement potential pairs route - backlog - Tim 
 - [ ] Populate legacy processed interferograms - backlog - Tim 
+- [x] Improvements to interferograms GET requests - Tim
 
 
 ## DUAP-InSAR-Processor
 - [ ] CDK for running processor in Batch - backlog - Tim
 - [ ] Add displacement map rastertiles - new colour table required - backlog
-- [ ] relocate rastertiles to correct s3 bucket - Mandip
+- [x] relocate rastertiles to correct s3 bucket - Mandip
 - [ ] Develop manual time-series workflow - Mandip/Drew
-- [ ] Reprocessing Reykjanes with 0 or minimal baseline optimization - Mandip/Drew
+- [x] Reprocessing Reykjanes with 0 or minimal baseline optimization - Mandip/Drew
 - [ ] Optimize Compute resources for DUAP-InSAR processing run - Mandip
-
-- [ ] Check for downlinked orbits and run RCM_orb_filt.py - Mandip - Backlog
+- [ ] Check for downlinked orbits and run RCM_orb_filt.py - Backlog - Mandip
 
 ## VRRC-InSAR-Hub 
 - [ ] Create Batch job in AWS to start processing - Tim
@@ -49,6 +49,7 @@
     - [ ] Reorganize S3 files - Tim 
          - [ ] Consolidate raw data bucket everything into A4200_Volcano folders
 
+- [ ] Deploying environment to new SSC LZA environment
 
 - [ ] Develop rough cost estimate for API and DB - Tim
     - [ ] Running $140 USD/month as of Jan 29, 2024 
@@ -60,20 +61,21 @@
     - [ ] Running $288.00 USD/month as of July , 2024
     - [ ] Running $354.17 USD/Month as of August, 2024
     - [ ] Running $437.00 USD/Month as of September, 2024
+    - [ ] Running $772.00 USD/Month as of October, 2024
+
 
 
 ## Documenting & Reporting
 - [ ] Milestone Report due end of Fiscal - Drew 
-- [ ] 1-pager for vrrc review - Mandip/Chloe
+- [x] 1-pager for vrrc review - Mandip/Chloe
 
 ## Administrative
 - [ ] Reviewing AWS ProServe proposal - in progress
 - [ ] Reviewing requirements for LZA - Not urgent 
-- [ ] Kickoff engagement with SSC Science Cloud Enablement
-- [ ] Request access to AWS LZA environment - Drew/Tim
+- [x] Kickoff engagement with SSC Science Cloud Enablement
+- [x] Request access to AWS LZA environment - Drew/Tim
 - [ ] Reid/Charles meeting re:operationalization 
 - [ ] Cloud Business Requirements (CBR) update - Drew 
-- [ ] Reach out to Hugo Drouin re: EODMS VAP API - backlog
 
 
 ## Demos
