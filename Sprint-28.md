@@ -70,23 +70,21 @@
 - [ ] AWS Batch Infrastructure - Chloe
 
 ## Documenting & Reporting
-- [ ] Milestone Report due end of Fiscal - Drew 
-- [x] 1-pager for vrrc review - Mandip/Chloe
+- [ ] Milestone Report due end of Fiscal - Drew
+- [ ] Research Papers - Drew/Mandip
 
 ## Administrative
 - [ ] Reviewing AWS ProServe proposal - in progress
 - [ ] Reviewing requirements for LZA - Not urgent 
-- [x] Kickoff engagement with SSC Science Cloud Enablement
-- [x] Request access to AWS LZA environment - Drew/Tim
-- [ ] Reid/Charles meeting re:operationalization 
+- [ ] Reid/Charles meeting re:operationalization - Drew
 - [ ] Cloud Business Requirements (CBR) update - Drew 
 
 
 ## Demos
-- Mandip - 
-- Chloe - 
-- Tim -
-- Drew - 
+- Mandip - Optimize Compute resources 
+- Chloe - AI Results / AI - Docker
+- Tim - Automatic processing via Hub
+- Drew - New volcano site: Mount Fentaly Global Volcano Watch
 
 ## Scrum Notes:
 
