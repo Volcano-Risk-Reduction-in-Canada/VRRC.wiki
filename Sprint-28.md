@@ -1,6 +1,7 @@
 # Sprint Notes
 
 ## VRRC Dashboard
+- [ ] Coherence Matrix loading latency, Profile Code - Chloe
 - [ ] Observation Log UI - backlog - Drew/Chloe
 - [ ] Test latest dash version - backlog - Mandip
 - [ ] Bilingual dashboard - backlog
@@ -8,26 +9,31 @@
 
 ## VRRC API
 - [ ] Implementing a observation log table 50% complete - backlog - Tim
-    - [x] Define observation data model -Tim /Chloe
-- [ ] Implement coherence matrix route - backlog - Tim 
-- [ ] Implement baselines route - backlog - Tim 
-- [ ] Implement potential pairs route - backlog - Tim 
 - [ ] Populate legacy processed interferograms - backlog - Tim 
-- [x] Improvements to interferograms GET requests - Tim
+
 - [ ] Add `Status` Field to `Site` endpoint - Tim
 - [ ] Change status to 'unassigned' after threshold
+- [ ] Implement coherence matrix route - backlog - Tim 
+- [ ] Implement baselines route - backlog - Tim 
+- [ ] Implement potential pairs route - backlog - Tim
 
 ## DUAP-InSAR-Processor
-- [ ] CDK for running processor in Batch - backlog - Tim
-- [ ] Add displacement map rastertiles - new colour table required - backlog
-- [x] relocate rastertiles to correct s3 bucket - Mandip
-- [ ] Develop manual time-series workflow - Mandip/Drew
-- [x] Reprocessing Reykjanes with 0 or minimal baseline optimization - Mandip/Drew
+- [ ] CDK for running processor in Batch - Tim
 - [ ] Optimize Compute resources for DUAP-InSAR processing run - Mandip
+- [ ] Add 'all pairs csv' generation workflow - Mandip/Drew
+
+- [ ] Develop manual time-series workflow - Mandip/Drew
+- [ ] Add displacement map rastertiles - new colour table required - backlog
 - [ ] Check for downlinked orbits and run RCM_orb_filt.py - Backlog - Mandip
+
 
 ## VRRC-InSAR-Hub 
 - [ ] Create Batch job in AWS to start processing - Tim
+
+## SSC LZA Environment
+- [ ] Spin up CDK - Tim
+- [x] Setup RDS Database - Tim
+- [ ] Creating IAM Roles - Tim
 
 ## System Architecture
 - [ ] Dedicated AWS (Staging) Environment - backlog - Tim/Drew
@@ -42,7 +48,7 @@
 
 - [ ] Optimize S3 storage classes - Tim
     - [x] Mohamed Amoura AWS Rep
-    - [ ] Reorganize S3 files - Tim 
+    - [ ] Reorganize S3 files - Mandip 
          - [ ] Consolidate raw data bucket everything into A4200_Volcano folders
 
 - [ ] Deploying environment to new SSC LZA environment
