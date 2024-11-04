@@ -51,8 +51,6 @@
     - [ ] Reorganize S3 files - Mandip 
          - [ ] Consolidate raw data bucket everything into A4200_Volcano folders
 
-- [ ] Deploying environment to new SSC LZA environment
-
 - [ ] Develop rough cost estimate for API and DB - Tim
     - [ ] Running $140 USD/month as of Jan 29, 2024 
     - [ ] Running $106 USD/month as of Feb 26, 2024 
@@ -64,8 +62,12 @@
     - [ ] Running $354.17 USD/Month as of August, 2024
     - [ ] Running $437.00 USD/Month as of September, 2024
     - [ ] Running $772.00 USD/Month as of October, 2024
+    - [ ] Running $476.11 USD/Month as of November, 2024
 
-
+## AI
+- [ ] Testing the COMET MODEL #1 #2 Testing/Reporting - Chloe
+- [ ] Create Docker file - Chloe
+- [ ] AWS Batch Infrastructure - Chloe
 
 ## Documenting & Reporting
 - [ ] Milestone Report due end of Fiscal - Drew 
