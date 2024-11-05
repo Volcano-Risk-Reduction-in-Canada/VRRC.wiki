@@ -88,3 +88,16 @@
 
 ## Scrum Notes:
 
+Tim - Deploying duap_insar_processor AWS Batch
+
+Chloe - Running AI Detection model
+      - re-running at new spatial resolution 
+
+Drew - Reviewing 2x papers 
+     - meeting with AWS s3 optimization
+     - Milestone Report
+     - Monthly costing 
+
+Mandip - gen_InSAR_pairs.py script
+       - add baker to the dev api
+       - if time permits, I will continue with optimization of compute resources
