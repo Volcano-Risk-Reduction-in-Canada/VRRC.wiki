@@ -88,6 +88,7 @@
 
 ## Scrum Notes:
 
+November 5, 2024
 Tim - Deploying duap_insar_processor AWS Batch
 
 Chloe - Running AI Detection model
@@ -101,3 +102,20 @@ Drew - Reviewing 2x papers
 Mandip - gen_InSAR_pairs.py script
        - add baker to the dev api
        - if time permits, I will continue with optimization of compute resources
+
+November 7, 2024
+Tim - Looking at duap_insar_processor - deploy with CDK
+    - Fixing way it handles .env file 
+    - Looked into LZA environment - deprioritized
+
+Drew - Working EPSL Paper and Mosaic Paper
+     - Milestone Report
+     - AWS Monthly budget
+
+Chloe - Working on AI detection 
+      - Finished documentation - Kilauea/Iceland
+      - Download disp wrp images scripts
+
+Mandip - Sending daily Batch Jobs
+       - Working through SSM connection blockers
+       - Blocked from adding site to vrrc-api
