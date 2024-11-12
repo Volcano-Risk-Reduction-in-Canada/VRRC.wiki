@@ -119,3 +119,17 @@ Chloe - Working on AI detection
 Mandip - Sending daily Batch Jobs
        - Working through SSM connection blockers
        - Blocked from adding site to vrrc-api
+
+November 12, 2024
+Drew - Mostly Writing article Mt Meager, Milestone Report
+     - Management Courses, security clearance
+     - Administrative tasks
+     - Putting together cloud budget
+     - Meeting CSA Volcano watch list refresh
+
+Chloe - Focussed on AI model 
+      - Comparing output from model to displacement map
+      - gdalwarp options
+
+Mandip - continue investigating failed jobs with AWS batch and in parallel continue with optimization of compute resources. 
+       - I will setup AWS via power shell, and hopefully add baker to the dev api.
