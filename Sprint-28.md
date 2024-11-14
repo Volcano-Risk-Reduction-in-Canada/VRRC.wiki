@@ -133,3 +133,19 @@ Chloe - Focussed on AI model
 
 Mandip - continue investigating failed jobs with AWS batch and in parallel continue with optimization of compute resources. 
        - I will setup AWS via power shell, and hopefully add baker to the dev api.
+
+November 14, 2024
+Tim - CDK for Batch processor
+    - Demo InSAR Hub
+
+Mandip - Baker site setup
+       - Setting up Reykjanes 5M4 with new DEM 
+       - DEM processing Iceland - convert to 4326
+       - Process all Reykjanes InSAR pairs
+
+Chloe - Continuing on AI model output to InSAR displacement
+      - Writing up results
+
+Drew - Writing up Final Milestone Report
+     - Writing up paper for CGS Journal (Meager)
+     - AWS Budget
