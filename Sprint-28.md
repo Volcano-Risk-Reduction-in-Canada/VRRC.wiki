@@ -149,3 +149,11 @@ Chloe - Continuing on AI model output to InSAR displacement
 Drew - Writing up Final Milestone Report
      - Writing up paper for CGS Journal (Meager)
      - AWS Budget
+
+November 19th
+Chloe - AI: building stats, looking for patterns, investigating confidence levels. 
+      - Site page latency issue
+
+Tim   - Working on automating insar processing
+      - created new job and queue definitions in CDK
+      - Working on changes to hub and duap-insar-processor to support automatic processing
