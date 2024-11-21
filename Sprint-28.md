@@ -159,12 +159,12 @@ Tim   - Working on automating insar processing
       - Working on changes to hub and duap-insar-processor to support automatic processing
 
 November 21st
-Tim   - New laptop - installing software
+Tim   - New laptop: installing software, getting it setup
       - Working on changes to hub and duap-insar-processor to support automatic processing
       - Working from booth street 1 day per week
 
 Mandip - Process all Reykjanes InSAR pairs blockers (blockers: getting some failed aws batch jobs) 
-       - Working on launch template for AWS Batch due to some failed jobs
+       - Working on EC2 launch template for AWS Batch due to some failed jobs
        - Optimization of compute resources
 
 Chloe - Site page latency issue investigation
