@@ -157,3 +157,15 @@ Chloe - AI: building stats, looking for patterns, investigating confidence level
 Tim   - Working on automating insar processing
       - created new job and queue definitions in CDK
       - Working on changes to hub and duap-insar-processor to support automatic processing
+
+November 21st
+Tim   - New laptop - installing software
+      - Working on changes to hub and duap-insar-processor to support automatic processing
+      - Working from booth street 1 day per week
+
+Mandip - Process all Reykjanes InSAR pairs blockers (blockers: getting some failed aws batch jobs) 
+       - Working on launch template for AWS Batch due to some failed jobs
+       - Optimization of compute resources
+
+Chloe - Site page latency issue investigation
+      - AI: building stats, looking for patterns, investigating confidence levels. (Blockers: waiting until all reykjanes pairs have been processed by Mandip)
