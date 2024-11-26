@@ -169,3 +169,13 @@ Mandip - Process all Reykjanes InSAR pairs blockers (blockers: getting some fail
 
 Chloe - Site page latency issue investigation
       - AI: building stats, looking for patterns, investigating confidence levels. (Blockers: waiting until all reykjanes pairs have been processed by Mandip)
+
+
+November 21st
+Tim   - Working on changes to to hub and duap-insar-processor to support automatic processing
+
+Chloe - Site page latency issue investigation, might be NRCan network issues? 
+      - Blockers: Waiting on Mandip for Reyjanes data to continue with AI: building stats, looking for patterns, investigating confidence levels.
+
+Mandip - Working on generating all Reykjanes 5M4 results
+       - Optimization of compute resources
