@@ -171,7 +171,7 @@ Chloe - Site page latency issue investigation
       - AI: building stats, looking for patterns, investigating confidence levels. (Blockers: waiting until all reykjanes pairs have been processed by Mandip)
 
 
-November 21st
+November 26th
 Tim   - Working on changes to to hub and duap-insar-processor to support automatic processing
 
 Chloe - Site page latency issue investigation, might be NRCan network issues? 
@@ -179,3 +179,18 @@ Chloe - Site page latency issue investigation, might be NRCan network issues?
 
 Mandip - Working on generating all Reykjanes 5M4 results
        - Optimization of compute resources
+
+
+November 28th
+Tim   - Digging into our InSAR processor issues, investigating on how to mimic Docker environment to the WSL Ubuntu environment, 
+      - Setting up WSL ubuntu environment, various issues
+
+Chloe - Wrapping up documentation
+      - Site page latency issue investigation, might be NRCan network issues? Not sure for now how to improve latency 
+      - Blockers: Waiting on Mandip for Reykjanes data to continue with AI: building stats, looking for patterns, investigating confidence levels.
+      - Will test DUAP locally
+
+Mandip - Working on generating all Reykjanes 5M4 results
+       - Optimization of compute resources
+       - Working on various CHIS projects
+       - Will test latency issues with dashboard and maybe if time permits, test DUAP locally.
