@@ -194,3 +194,27 @@ Mandip - Working on generating all Reykjanes 5M4 results
        - Optimization of compute resources
        - Working on various CHIS projects
        - Will test latency issues with dashboard and maybe if time permits, test DUAP locally.
+
+December 4, 2024
+Tim - Updates to duap-insar-processor - API integration
+
+Mandip - Working on CHIS projects
+       - Tested site/beam latency off NRCan network
+       - Optimizing Compute Costing 
+       - New EC2 launch template larger storage space
+       - Re-processed all Reykjanes - less than $500
+
+Chloe - Working on AI auto detection 
+      - plotting different metrics for detection
+      - Accuracy and sensitivity assessment
+      - Site/Beam callback dashboard updates
+
+Drew - Giovanni additional funds for AWS pro-serve 
+     - SSC LZA Environment biweekly meetings
+     - AWS S3 queries
+     - Writing up - 
+           - CJES Article
+           - Milestone report
+           - AI Conference paper (IGARSS or CSRSS) 
+
+
