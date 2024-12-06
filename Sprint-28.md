@@ -2,6 +2,7 @@
 
 ## VRRC Dashboard
 - [ ] Coherence Matrix loading latency, Profile Code - Chloe
+- [x] Site/beam change callback grabs most recent IFG from selected site/beam rather than default meager beam - Chloe
 - [ ] Observation Log UI - backlog - Drew/Chloe
 - [ ] Test latest dash version - backlog - Mandip
 - [ ] Bilingual dashboard - backlog
@@ -11,29 +12,30 @@
 - [ ] Implementing a observation log table 50% complete - backlog - Tim
 - [ ] Populate legacy processed interferograms - backlog - Tim 
 
-- [ ] Add `Status` Field to `Site` endpoint - Tim
-- [ ] Change status to 'unassigned' after threshold
+- [ ] Add `Unrest Status` Field to `Site` endpoint - Tim
+- [ ] Change unrest status to 'unassigned' after threshold
 - [ ] Implement coherence matrix route - backlog - Tim 
 - [ ] Implement baselines route - backlog - Tim 
 - [ ] Implement potential pairs route - backlog - Tim
 
 ## DUAP-InSAR-Processor
-- [ ] CDK for running processor in Batch - Tim
-- [ ] Optimize Compute resources for DUAP-InSAR processing run - Mandip
-- [ ] Add 'all pairs csv' generation workflow - Mandip/Drew
+- [x] CDK for running processor in Batch - Tim
+- [x] Optimize Compute resources for DUAP-InSAR processing run - Mandip
+      - c5a.2xlarge, launch templates, larger 
+- [x] Add 'all pairs csv' generation workflow - Mandip/Drew
 
-- [ ] Develop manual time-series workflow - Mandip/Drew
+- [ ] Develop manual time-series workflow - backlog - Mandip/Drew
 - [ ] Add displacement map rastertiles - new colour table required - backlog
-- [ ] Check for downlinked orbits and run RCM_orb_filt.py - Backlog - Mandip
 
 
 ## VRRC-InSAR-Hub 
 - [ ] Create Batch job in AWS to start processing - Tim
 
 ## SSC LZA Environment
-- [ ] Spin up CDK - Tim
+- [ ] Spin up CDK - Tim - blocked by permissions
 - [x] Setup RDS Database - Tim
-- [ ] Creating IAM Roles - Tim
+- [ ] Creating IAM Roles - Tim- blocked by permissions
+- [ ] Setup biweekly technical meeting with Ryne - Drew
 
 ## System Architecture
 - [ ] Dedicated AWS (Staging) Environment - backlog - Tim/Drew
@@ -62,7 +64,7 @@
     - [ ] Running $354.17 USD/Month as of August, 2024
     - [ ] Running $437.00 USD/Month as of September, 2024
     - [ ] Running $772.00 USD/Month as of October, 2024
-    - [ ] Running $476.11 USD/Month as of November, 2024
+    - [ ] Running $862.98 USD/Month as of November, 2024
 
 ## AI
 - [ ] Testing the COMET MODEL #1 #2 Testing/Reporting - Chloe
@@ -76,8 +78,8 @@
 ## Administrative
 - [ ] Reviewing AWS ProServe proposal - in progress
 - [ ] Reviewing requirements for LZA - Not urgent 
-- [ ] Reid/Charles meeting re:operationalization - Drew
-- [ ] Cloud Business Requirements (CBR) update - Drew 
+- [x] Reid/Charles meeting re:operationalization - Drew
+- [x] Cloud Business Requirements (CBR) update - Drew 
 
 
 ## Demos
