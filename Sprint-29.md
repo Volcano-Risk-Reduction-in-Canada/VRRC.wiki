@@ -85,3 +85,13 @@
 
 ## Scrum Notes:
 
+December 10, 2024
+Tim - duap insar processor API IFG status updates
+
+Chloe - Working on AI predictions for Reykjanes unrest events
+
+Drew - Finalizing Chilcotin RCM SCWG Request
+     - Writing up results and abstracts
+
+Mandip - Cleaning up S3 buckets
+       - Cleaning up old sites from API 
