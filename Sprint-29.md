@@ -100,7 +100,8 @@ Thursday December 12,
 Tim - Working on duap_insar_processor
     - Update API when processing
 
-Chloe - 
+Chloe - finished processing the data and plotting all the charts.
+      - I talked to Mandip and the 4 missing pairs are because they don’t have any disp images. Mandip reprocessed it in duap and I checked again this morning and the images still aren’t there, which means the images aren’t possible to generate.
 
 Drew - Writing up CJES
      - Writing M report
