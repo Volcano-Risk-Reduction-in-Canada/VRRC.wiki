@@ -95,3 +95,19 @@ Drew - Finalizing Chilcotin RCM SCWG Request
 
 Mandip - Cleaning up S3 buckets
        - Cleaning up old sites from API 
+
+Thursday December 12, 
+Tim - Working on duap_insar_processor
+    - Update API when processing
+
+Chloe - 
+
+Drew - Writing up CJES
+     - Writing M report
+     - Presenting to RCM Std Working Group - Upgrading Chilcotin Coverage
+     - Plotting Chloe AI results
+     - Writing up AI abstract
+
+Mandip - Cleaning up S3 buckets and site API
+       - Backlog InSAR processing
+       - Away M-F next week
