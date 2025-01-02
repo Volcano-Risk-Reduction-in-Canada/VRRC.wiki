@@ -12,27 +12,25 @@
 - [ ] Add `Unrest Status` Field to `Targets` endpoint - Tim
 - [ ] Change unrest status to 'unassigned' after threshold
 
-- [ ] Populate legacy processed interferograms - backlog - Tim 
+- [ ] Populate legacy processed interferograms - backlog - Tim/Mandip
 - [ ] Implement coherence matrix route - backlog - Tim 
 - [ ] Implement baselines route - backlog - Tim 
 - [ ] Implement potential pairs route - backlog - Tim
 
 ## DUAP-InSAR-Processor
-- [ ] CDK for running processor in Batch - Tim
-- [ ] Add Interferogram Status update via VRRC-API - Tim/Drew
-
+- [ ] CDK for running processor in Batch 80% complete - Tim
+- [x] Add Interferogram Status update via VRRC-API - Tim/Drew
 - [ ] Add displacement map rastertiles - new colour table required - backlog
 
 
 ## VRRC-InSAR-Hub 
-- [ ] Create Batch job in AWS to start processing - Tim
-- [ ] Filter EODMS downloads to only download definitive orbits - Mandip
+- [x] Create Batch job in AWS to start processing - Tim
+- [x] Filter EODMS downloads to only download definitive orbits - Mandip
 
 ## SSC LZA Environment
 - [ ] Spin up CDK - Tim - blocked by permissions
 - [x] Setup RDS Database - Tim
 - [ ] Creating IAM Roles - Tim- blocked by permissions
-- [ ] Setup biweekly technical meeting with Ryne - Drew
 
 ## System Architecture
 - [ ] Automate CDK deployment
@@ -45,8 +43,8 @@
     - [ ] Batch process for Duap Insar Processor - Tim
 
 - [ ] Optimize S3 storage classes - Tim
-    - [ ] Reorganize S3 files - Mandip 
-         - [ ] Consolidate raw data bucket everything into A4200_Volcano folders
+    - [x] Reorganize S3 files - Mandip 
+    - [x] Consolidate raw data bucket everything into A4200_Volcano folders
     - [ ] Run Queries provided by AWS - Mandip
 
 - [ ] Develop rough cost estimate for API and DB - Tim
@@ -61,9 +59,10 @@
     - [ ] Running $437.00 USD/Month as of September, 2024
     - [ ] Running $772.00 USD/Month as of October, 2024
     - [ ] Running $862.98 USD/Month as of November, 2024
+    - [ ] Running $452.04 USD/Month as of December, 2024
 
 ## AI
-- [ ] Testing the COMET MODEL #1 #2 Testing/Reporting - Chloe
+- [x] Testing the COMET MODEL #1 #2 Testing/Reporting - Chloe
 - [ ] Create Docker file - Chloe
 - [ ] AWS Batch Infrastructure - Chloe
 
@@ -73,13 +72,16 @@
 
 ## Administrative
 - [ ] Reviewing AWS ProServe proposal - in progress
-- [ ] Reviewing requirements for LZA - Not urgent 
 - [ ] Cloud Business Requirements (CBR) update - Drew 
 
+## RCM Orders
+- Iteration 1F - submitted 
+- Volcano Background Watch - Review
+- Reykjanes/Kilauea - resubmit - Mandip 
 
 ## Demos
 - Mandip - AWS S3 queries 
-- Chloe - AI Model Results 
+- Chloe - 
 - Tim - Automated Processing with AWS Batch - InSAR hub 
 - Drew - Publication Figures 
 
