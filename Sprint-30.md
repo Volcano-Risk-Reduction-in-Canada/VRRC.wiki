@@ -83,6 +83,15 @@
 ## Scrum Notes:
 
 January 7, 2025 
+Tim - Cleaning up cdk PRs
+    - Looking into Obs log endpoint
+
+Mandip - Organizing legacy data SLC API vs S3
+       - Scripted checking for missing records
+       - CDK PR Review
+
+Drew - IAVCEIx2, IGARSS extended abstract, 
+     - Fixing Issue with AI model masking
 
 January 9. 2025
 
