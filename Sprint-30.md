@@ -107,6 +107,15 @@ Mandip - Matching SLC from API to EODMS
        - Some product URI mismatch in legacy data
        - Some records with EODMS IDs null
 
+Drew - IGARSS TCP Request
+     - Mosaic Creek 2022 Paper
+     - EGU, 2X AVCEI, IGARSS Abstracts
+     - EPSL Paper
+     - AWS Pro Services - Move Ahead With Workstream-1 
+     - Cloud Business Requiremnents - Cloud Hosting Decision
+     - Working with Chloe to stand up AI project
+     - 
+
 
 January 21, 2025
 
