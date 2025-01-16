@@ -98,6 +98,15 @@ January 9. 2025
 January 14, 2025
 
 January 16, 2025
+Tim - LZA Stack deployment, fixed boundary policy
+    - Ironing out bugs with deployment 
+    - Making some progress observation log UI 
+
+Mandip - Matching SLC from API to EODMS
+       - Downloading missing data
+       - Some product URI mismatch in legacy data
+       - Some records with EODMS IDs null
+
 
 January 21, 2025
 
