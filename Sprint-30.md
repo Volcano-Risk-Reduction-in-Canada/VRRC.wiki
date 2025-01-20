@@ -95,27 +95,23 @@ Drew - IAVCEIx2, IGARSS extended abstract,
 
 January 9. 2025
 
+Tim - API handling for duplicate interferograms
+    - Safeguards for Batch job creation
+    - Observation log endpoints
+    - Order SLC based on Beam ID
+
+Drew - IGARSS Abstract Text Complete 
+     - IAVCEI Abstract Text Complete 
+     - CBR Forms
+
+Mandip - Working through missing API records for SLC 
+       - Blocked by BeamID additon to InSAR hub
+       - Automate IFG Legacy API population via script
+       - Fixing gen_insar_pairs_all.py
+
 January 14, 2025
 
 January 16, 2025
-Tim - LZA Stack deployment, fixed boundary policy
-    - Ironing out bugs with deployment 
-    - Making some progress observation log UI 
-
-Mandip - Matching SLC from API to EODMS
-       - Downloading missing data
-       - Some product URI mismatch in legacy data
-       - Some records with EODMS IDs null
-
-Drew - IGARSS TCP Request
-     - Mosaic Creek 2022 Paper
-     - EGU, 2X AVCEI, IGARSS Abstracts
-     - EPSL Paper
-     - AWS Pro Services - Move Ahead With Workstream-1 
-     - Cloud Business Requiremnents - Cloud Hosting Decision
-     - Working with Chloe to stand up AI project
-     - 
-
 
 January 21, 2025
 
