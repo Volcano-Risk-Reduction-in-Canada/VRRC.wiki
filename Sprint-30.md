@@ -114,6 +114,17 @@ January 14, 2025
 January 16, 2025
 
 January 21, 2025
+Tim - CDK Working with LZA
+    - Still need to test deploy the dashboard
+    - Working away on observation log
+
+Mandip - Continuing data harmonization
+       - CHIS Visitors Presentaton
+
+Drew - Milestone Report
+     - Looking AWS Pro Services 
+     - Playing with synthetic data for 
+     - Testing global in LZA 
 
 January 23, 2025
 
