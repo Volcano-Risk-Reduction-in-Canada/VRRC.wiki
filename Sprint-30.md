@@ -127,6 +127,19 @@ Drew - Milestone Report
      - Testing global in LZA 
 
 January 23, 2025
+Tim - Working on LZA vrrc-api polarization issue
+    - PR for insar-hub 
+    - PR for vrrc-api wrapped up in obs log PR changes
+    - Obs log 50-65% complete
+
+Mandip - Harmonizing API, S3, EODMS in vrrc-dev
+       - Netherland visitors at CHIS all next week TU Delf KMMI
+
+Drew - Writing up documentation
+     - AWS budgeting for this year and next 
+     - conference papers and editing other papers
+     - Testing LZA environment 
+     - Playing around with Synthetic InSAR Generation
 
 January 28, 2025
 
