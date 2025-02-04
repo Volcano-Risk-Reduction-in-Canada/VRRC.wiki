@@ -141,5 +141,11 @@ Drew - Writing up documentation
      - Testing LZA environment 
      - Playing around with Synthetic InSAR Generation
 
-January 28, 2025
+February 4th, 2025
+Tim - Observation log API changes - made PR
+    - Additional polarization types
+    - Rave Alerts for processed jobs
 
+Mandip - Harmonizing the API and S3 buckets
+       - Sorting through various sites
+       - Duap insar processor fixes
