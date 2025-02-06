@@ -149,3 +149,17 @@ Tim - Observation log API changes - made PR
 Mandip - Harmonizing the API and S3 buckets
        - Sorting through various sites
        - Duap insar processor fixes
+
+February 6th, 2024
+Tim - Looking at Rave alerting system implementation
+    - Observation log done - Pending PR
+
+Mandip - Working on harmonizing API, S3 buckets
+       - Working on Harmonizing interferograms - 50% done 
+       - Reviewing PRs x2 
+       - InSAR Processing update - update all IFG pairs
+
+Drew - Populating Global Volcano Watch in LZA
+     - Working on Final Report for InSAR system 
+     - Working with Chloe Research Project
+     - Playing around with synthetic InSAR modelling
