@@ -7,10 +7,10 @@
 - [ ] Bilingual dashboard - backlog
 
 ## VRRC API
-- [ ] Implementing a observation log table 50% complete - backlog - Tim
+- [x] Implementing a observation log table 50% complete - backlog - Tim
 - [ ] Add `Unrest Status` Field to `Targets` endpoint - Tim
-- [ ] Populate legacy processed interferograms - backlog - Tim/Mandip
-- [ ] Remove unused international sites - Mandip
+- [ ] Populate legacy processed interferograms - backlog - Tim/Mandip 19/24 complete
+- [x] Remove unused international sites - Mandip
 
 - [ ] Change unrest status to 'unassigned' after threshold - backlog - Tim 
 - [ ] Implement coherence matrix route - backlog - Tim 
@@ -18,20 +18,22 @@
 - [ ] Implement potential pairs route - backlog - Tim
 
 ## DUAP-InSAR-Processor
-- [ ] Run get_latest_pairs.py - Mandip 
+- [ ] Run get_latest_pairs.py - Mandip 50% complete
 - [ ] Add displacement map rastertiles - new colour table required - backlog
 
 
 ## VRRC-InSAR-Hub 
 - [ ] turn on auto processing trigger - Tim
+- [ ] Add rave notifications to insar processing queue - Tim
 
 ## SSC LZA Environment
-- [ ] Deploy stack with CDK - Tim - blocked by permissions
-- [ ] Creating IAM Roles - Tim- blocked by permissions
+- [x] Deploy stack with CDK - Tim - blocked by permissions
+- [x] Creating IAM Roles - Tim- blocked by permissions
 - [ ] Populate International Volcanoes (Sites, Beams, Targets, Studies) - Drew/Chloe
 
+
 ## System Architecture
-- [x] Automate CDK deployment
+- [x] Automate CDK deployment 
     - [x] PosGreSQL
     - [x] PostGIS - manually implemented on RDS
     - [x] VRRC API 
@@ -56,6 +58,7 @@
     - [ ] Running $772.00 USD/Month as of October, 2024
     - [ ] Running $862.98 USD/Month as of November, 2024
     - [ ] Running $452.04 USD/Month as of December, 2024
+    - [ ] Running $496.88 USD/Month as of January, 2025
 
 ## AI
 - [x] Testing the COMET MODEL #1 #2 Testing/Reporting - Chloe
@@ -74,6 +77,7 @@
 ## RCM Orders
 - Volcano Background Watch - Review - Drew
 - Transfer Volcano Orders from GSC to CHIS 
+- Edgecumbe Acquiring Downlinked orbits - Drew 
 
 ## Demos
 - Mandip - S3 - API Harmonization Workflow
