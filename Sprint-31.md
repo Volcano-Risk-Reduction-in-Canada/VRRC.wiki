@@ -88,3 +88,14 @@
 - Drew - International Volcano Watch Results
 
 ## Scrum Notes:
+
+2025-02-13
+Tim - Setting up daily rave notifications in vrrc-insar-hub
+
+Mandip - Reprocessing Definitive orbits and single polarization
+       - Adding get_latest_pairs.py to duap_insar_processor.py
+
+Drew - Processing GVW backlog 
+     - Writing Milestone final report
+     - AWS pro serve procurement
+
