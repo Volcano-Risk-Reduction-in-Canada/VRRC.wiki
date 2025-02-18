@@ -99,3 +99,18 @@ Drew - Processing GVW backlog
      - Writing Milestone final report
      - AWS pro serve procurement
 
+2025-02-18
+Tim - Switched on auto processing as of 2025-02-17
+    - Appears to be working 
+    - Integrating Rave into the InSAR hub
+
+Mandip - Reprocessing definitive orbits
+       - Harmonizing API, S3 buckets and available data in EODMS
+       - Submit Edgecumbe Definitive orbits 
+       - Re-ording Kilauea
+       - CMOS-CGU presentation
+
+Drew - Almost done GVW InSAR Processing
+     - Still a lot of Downlinked GVW 
+     - Final Report 
+     - Wrangling procurement/HR 
