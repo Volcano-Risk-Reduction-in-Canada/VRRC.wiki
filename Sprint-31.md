@@ -114,3 +114,21 @@ Drew - Almost done GVW InSAR Processing
      - Still a lot of Downlinked GVW 
      - Final Report 
      - Wrangling procurement/HR 
+
+2025-02-20
+Tim - Completed Rave alert changes from InSAR Huh
+    - Deploy Rave Alerts via CDK
+    - Unrest status
+    - Switching EODMS Credentials in AWS Secrets
+    - Prerequisite for full deployment - email to document 
+
+Mandip - Generate InSAR_Pair_list in duap_insar_processor. Connected to data_utils now
+       - Reviewing Rave Alert PR
+       - Downloading Edgecumbe SLCs
+       - Kilauea Orders Submitted
+
+Drew - Working Observation Log Callback Components
+     - Barbarburdunga added to Volcano Watch BG
+     - Finishing up Volcano watch processing in LZA
+     - Paper Review CJES
+     - Milestone Paper
