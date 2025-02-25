@@ -132,3 +132,20 @@ Drew - Working Observation Log Callback Components
      - Finishing up Volcano watch processing in LZA
      - Paper Review CJES
      - Milestone Paper
+
+2025-02-25
+Tim - Enabled Automatic Processing with Mandip's EODMS credentials
+    - PR Reviewed for Rave Alert System - merged and deployed
+    - Writing Deployment Guide - CED repo branch with README
+
+Mandip - All InSAR for Edgecumbe Complete
+       - PR for All Pairs
+       - Renew Kilauea Order
+       - Mt Spurr 16m RD-Adhoc
+       - Added Mt Spurr Site
+
+Drew - Finished Processing GVW
+     - HR Tasks 
+     - Working on Observation Log UI
+     - Presentation Slides x2
+     - 
