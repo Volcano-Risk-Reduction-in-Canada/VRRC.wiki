@@ -148,4 +148,18 @@ Drew - Finished Processing GVW
      - HR Tasks 
      - Working on Observation Log UI
      - Presentation Slides x2
-     - 
+
+2025-02-27
+Tim - Working on documenting deployment process
+    - Documenting DB deployment
+    - Document CDK deployment
+    - Deploy Rave to Dev 
+
+Mandip - Looking into VRRC dashboard latency
+       - Run S1 in duap
+       - Building docker vrrc containers
+
+Drew - Milestone Final Milestone Report 
+     - Working with Chloe AI detection
+     - Building containers 
+     - Dashboard Observation log ui
