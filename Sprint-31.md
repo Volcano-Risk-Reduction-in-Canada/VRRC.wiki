@@ -1,7 +1,7 @@
 # Sprint Notes
 
 ## VRRC Dashboard
-- [ ] Observation Log UI - backlog - Drew/Mandip
+- [x] Observation Log UI - Drew/Mandip
 - [ ] Coherence Matrix loading latency, Profile Code - Mandip
 
 - [ ] Test latest dash version - backlog - Mandip
@@ -10,7 +10,7 @@
 ## VRRC API
 - [ ] Add `Unrest Status` Field to `Targets` endpoint - Tim
 - [ ] Populate legacy processed interferograms - backlog - Tim/Mandip 19/24 complete
-- [ ] Update Readme docker-compose line - Tim 
+- [x] Update Readme docker-compose line - Tim 
 
 - [ ] Change unrest status to 'unassigned' after threshold - backlog - Tim 
 - [ ] Implement coherence matrix route - backlog - Tim 
@@ -18,20 +18,20 @@
 - [ ] Implement potential pairs route - backlog - Tim
 
 ## DUAP-InSAR-Processor
-- [ ] Run get_latest_pairs.py - Mandip 50% complete
+- [x] Run get_latest_pairs.py - Mandip 50% complete
 - [ ] Add displacement map rastertiles - new colour table required - backlog
 
 
 ## VRRC-InSAR-Hub 
-- [ ] turn on auto processing trigger - Tim
-- [ ] Add rave notifications to insar processing queue - Tim
+- [x] turn on auto processing trigger - Tim
+- [x] Add rave notifications to insar processing queue - Tim
 - [ ] Document installation instructions - Tim 
-- [ ] Update EODMS credentials in dev and LZA - Tim/Mandip
+- [x] Update EODMS credentials in dev and LZA - Tim/Mandip
 
 ## SSC LZA Environment
 - [x] Deploy stack with CDK - Tim - blocked by permissions
 - [x] Creating IAM Roles - Tim- blocked by permissions
-- [ ] Populate International Volcanoes (Sites, Beams, Targets, Studies) - Drew/Chloe
+- [x] Populate International Volcanoes (Sites, Beams, Targets, Studies) - Drew/Chloe
 
 
 ## System Architecture
@@ -49,7 +49,7 @@
 - [ ] Optimize S3 storage classes
     - [ ] Run Queries provided by AWS backlog
 
-- [ ] Develop rough cost estimate for API and DB - Tim
+- [ ] Develop rough cost estimate for VRRC System
     - [ ] Running $140 USD/month as of Jan 29, 2024 
     - [ ] Running $106 USD/month as of Feb 26, 2024 
     - [ ] Running $145 USD/month as of March 18, 2024
@@ -63,6 +63,7 @@
     - [ ] Running $862.98 USD/Month as of November, 2024
     - [ ] Running $452.04 USD/Month as of December, 2024
     - [ ] Running $496.88 USD/Month as of January, 2025
+    - [ ] Running $457.31 USD/Month as of February, 2025
 
 ## AI
 - [x] Testing the COMET MODEL #1 #2 Testing/Reporting - Chloe
@@ -78,14 +79,14 @@
 - [ ] Cloud Business Requirements (CBR) update - Drew 
 
 ## RCM Orders
-- Volcano Background Watch - Review - Drew
-- Transfer Volcano Orders from GSC to CHIS 
-- Edgecumbe Acquiring Downlinked orbits - Drew 
+- [x] Volcano Background Watch - Review - Drew
+- [x] Transfer Volcano Orders from GSC to CHIS 
+- [x] Edgecumbe Acquiring Downlinked orbits - Drew 
 
 ## Demos
-- Mandip - Observation UI
+- Mandip - 
 - Tim -  Rave Notifications
-- Drew - International Volcano Watch Results
+- Drew - Observation UI
 
 ## Scrum Notes:
 
