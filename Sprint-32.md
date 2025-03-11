@@ -84,3 +84,15 @@
 - Drew - ???
 
 ## Scrum Notes:
+
+March 11, 2025
+Tim - Deployed Change to VRRC API with Unrest status field (all null) 
+    - Documentation
+
+Mandip - Working on CHIS other work
+       - Securewatch - excess optical 
+       - Dashboard latency issue 
+       - Familiarizing with CDK
+       
+Drew - Final Milestone report
+     - Observation Log UI
