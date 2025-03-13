@@ -96,3 +96,20 @@ Mandip - Working on CHIS other work
        
 Drew - Final Milestone report
      - Observation Log UI
+
+March 14, 2025
+Tim - Finalizing Documentation
+    - Dashboard PR Review
+
+Drew - Dashboard PR
+     - Provided access to Dashboard to Melanie and Yannick
+     - Milestone Report
+     - Going into the field work next week 
+     - Submitting RCM orders this week Iteration 1F go for final submission
+     - Abstract accepted to IAVCEI
+
+Mandip - Review API and Dashboard PRs
+       - Other CHIS work
+       - Meeting with MGMT
+
+
